@@ -1,0 +1,14 @@
+# shellcheck shell=bash
+
+# SkyWater: sky130 (Ciel variant B, user-writable PDK_ROOT without sudo)
+export PDK_ROOT="${SKY130B_PDK_ROOT:-$HOME/.ciel}"
+export PDK=sky130B
+export PDKPATH="$PDK_ROOT/$PDK"
+export STD_CELL_LIBRARY=sky130_fd_sc_hd
+export SPICE_USERINIT_DIR="$PDKPATH/libs.tech/ngspice"
+export KLAYOUT_PATH="$PDKPATH/libs.tech/klayout"
+
+if [ ! -d "$PDKPATH" ]; then
+    echo "Warning: PDK directory not found at $PDKPATH." >&2
+    echo "Run 'source setup_sky130B.sh' to install Sky130B via Ciel." >&2
+fi
