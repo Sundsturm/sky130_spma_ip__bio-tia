@@ -1,4 +1,4 @@
-﻿# Set default PDK_ROOT
+# Set default PDK_ROOT
 if { ![info exists env(PDK_ROOT)] } {
   puts stderr "Warning: PDK_ROOT env. var. not found or empty, trying to find an open_pdks install"
   if {[file isdir /usr/share/pdk]} {set ::env(PDK_ROOT) /usr/share/pdk
@@ -53,11 +53,16 @@ if {![llength [info commands append_xschem_library_path_unique]]} {
 
 # Add current directory to xschem library path
 append_xschem_library_path_unique [file dirname [info script]]
-append_xschem_library_path_unique [file join [file dirname [info script]] ../../testbenches/xschem]
+set _tb_dir [file join [file dirname [info script]] ../testbenches/xschem]
+if {[file isdir $_tb_dir]} {
+    append_xschem_library_path_unique $_tb_dir
+}
 
-# Source macro xschemrc
-source [file dirname [info script]]/../../macros/inverter/schematic/xschem/xschemrc
-source [file dirname [info script]]/../../macros/counter/schematic/xschem/xschemrc
+# Source optional macro xschemrc (inverter dependency removed)
+set _counter_rc [file join [file dirname [info script]] ../macros/counter/schematic/xschem/xschemrc]
+if {[file exists $_counter_rc]} {
+    source $_counter_rc
+}
 
 # Pin the netlist directory to the simulations folder of the loaded schematic
 if {![llength [info commands pin_netlist_dir]]} {
@@ -65,6 +70,8 @@ if {![llength [info commands pin_netlist_dir]]} {
     set dir [file normalize $dir]
     if {[string match */schematic/xschem $dir]} {
       set dir [file join $dir ../../testbenches/xschem]
+    } elseif {[string match */schematic $dir]} {
+      set dir [file join $dir ../testbenches/xschem]
     } elseif {![string match */testbenches/xschem $dir] && ![string match */cace/templates $dir]} {
       return
     }

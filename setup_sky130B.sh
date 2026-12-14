@@ -7,7 +7,7 @@
 #   SKY130B_PDK_ROOT=<dir>               (default: $HOME/.ciel)
 #   SKY130_VERSION=<hash>                (default: latest version from 'ciel ls-remote --pdk sky130B')
 #   CIEL_MODE=build|enable               (default: build; 'build' runs 'ciel build' before 'ciel enable')
-#   CIEL_JOBS=<N>                        (parallel jobs when building via Ciel, default: nproc)
+#   CIEL_JOBS=<N>                        (parallel jobs when building via Ciel, default: 2 to avoid OOM)
 #   CIEL_KEEP_BUILD_ARTIFACTS=0|1        (default: 0, clears intermediate build artifacts after build)
 
 _is_sourced=0
@@ -33,9 +33,9 @@ REPO_ROOT="$(cd "$(dirname "${_script_path}")" && pwd)"
 PDK_ROOT="${SKY130B_PDK_ROOT:-$HOME/.ciel}"
 SKY130B_DIR="${PDK_ROOT}/sky130B"
 DESIGNINIT_FILE="${REPO_ROOT}/.designinit_sky130B"
-CIEL_MODE="${CIEL_MODE:-build}"
-CIEL_JOBS="${CIEL_JOBS:-$(nproc 2>/dev/null || echo 1)}"
-CIEL_KEEP_BUILD_ARTIFACTS="${CIEL_KEEP_BUILD_ARTIFACTS:-0}"
+_ciel_mode="${CIEL_MODE:-build}"
+_ciel_jobs="${CIEL_JOBS:-2}"
+_ciel_keep_artifacts="${CIEL_KEEP_BUILD_ARTIFACTS:-0}"
 
 if [ ! -f "${DESIGNINIT_FILE}" ]; then
     echo "Error: ${DESIGNINIT_FILE} not found." >&2
@@ -70,14 +70,21 @@ else
 
     echo "Using Sky130B version: ${SKY130_VERSION}"
 
-    if [ "${CIEL_MODE}" = "build" ]; then
+    if [ "${_ciel_mode}" = "build" ]; then
         _artifact_flag="--clear-build-artifacts"
-        if [ "${CIEL_KEEP_BUILD_ARTIFACTS}" = "1" ]; then
+        if [ "${_ciel_keep_artifacts}" = "1" ]; then
             _artifact_flag="--keep-build-artifacts"
         fi
-        echo "Building Sky130B from source via Ciel into ${PDK_ROOT} (jobs=${CIEL_JOBS}, ${_artifact_flag})..."
-        ciel build --pdk-root "${PDK_ROOT}" --pdk sky130B --jobs "${CIEL_JOBS}" "${_artifact_flag}" "${SKY130_VERSION}" || {
+        echo "Building Sky130B from source via Ciel into ${PDK_ROOT} (jobs=${_ciel_jobs}, ${_artifact_flag})..."
+        ciel build --pdk-root "${PDK_ROOT}" --pdk sky130B --jobs "${_ciel_jobs}" "${_artifact_flag}" "${SKY130_VERSION}" || {
             echo "Error: ciel build failed." >&2
+            _latest_log="$(ls -dt "${PDK_ROOT}/ciel/sky130/build/${SKY130_VERSION}/logs"/build_sky130-*/install.log 2>/dev/null | head -n 1)"
+            if [ -n "${_latest_log}" ] && [ -f "${_latest_log}" ]; then
+                echo "--- Key error lines in ${_latest_log} ---" >&2
+                grep -nE "(\*\*\*|Error:|FATAL|Killed|Segmentation|No such file|Permission denied)" "${_latest_log}" | grep -v "Cannot find file sky130.*/libs.ref/sky130_fd_pr/mag" | head -n 30 >&2
+                echo "--- Last 25 lines of ${_latest_log} ---" >&2
+                tail -n 25 "${_latest_log}" >&2
+            fi
             _exit_or_return 1 || return 1
         }
     fi
