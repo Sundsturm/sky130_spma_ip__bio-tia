@@ -21,32 +21,32 @@ N 210 -220 210 -200 {lab=VDD}
 N 590 140 590 160 {lab=VSS}
 N 210 -140 210 -120 {lab=#net1}
 N 590 60 590 80 {lab=#net2}
-N 140 -170 170 -170 {lab=#net3}
-N 630 110 660 110 {lab=#net4}
+N 140 -170 170 -170 {lab=VB1T}
+N 630 110 660 110 {lab=VB4T}
 N 1050 210 1170 210 {lab=VB3}
 N 1050 410 1170 410 {lab=VB4}
 N 1110 190 1110 210 {lab=VB3}
 N 1110 390 1110 410 {lab=VB4}
 N 1110 380 1110 390 {lab=VB4}
 N 1110 180 1110 190 {lab=VB3}
-N 1010 240 1010 280 {lab=#net5}
-N 1210 240 1210 280 {lab=#net6}
-N 1010 280 1010 380 {lab=#net5}
-N 1210 280 1210 380 {lab=#net6}
-N 310 0 310 280 {lab=#net5}
-N 310 280 910 280 {lab=#net5}
-N 110 -0 110 340 {lab=#net6}
-N 110 340 1110 340 {lab=#net6}
-N 1010 440 1010 480 {lab=#net7}
-N 1210 440 1210 480 {lab=#net8}
-N 1010 -340 1010 -200 {lab=#net9}
-N 1210 -340 1210 -200 {lab=#net10}
-N 490 -300 490 -60 {lab=#net10}
-N 490 -300 1110 -300 {lab=#net10}
-N 690 -240 690 -60 {lab=#net9}
-N 690 -240 910 -240 {lab=#net9}
-N 1010 -440 1010 -400 {lab=#net11}
-N 1210 -440 1210 -400 {lab=#net12}
+N 1010 240 1010 280 {lab=#net3}
+N 1210 240 1210 280 {lab=#net4}
+N 1010 280 1010 380 {lab=#net3}
+N 1210 280 1210 380 {lab=#net4}
+N 310 0 310 280 {lab=#net3}
+N 310 280 910 280 {lab=#net3}
+N 110 -0 110 340 {lab=#net4}
+N 110 340 1110 340 {lab=#net4}
+N 1010 440 1010 480 {lab=#net5}
+N 1210 440 1210 480 {lab=#net6}
+N 1010 -340 1010 -200 {lab=#net7}
+N 1210 -340 1210 -200 {lab=#net8}
+N 490 -300 490 -60 {lab=#net8}
+N 490 -300 1110 -300 {lab=#net8}
+N 690 -240 690 -60 {lab=#net7}
+N 690 -240 910 -240 {lab=#net7}
+N 1010 -440 1010 -400 {lab=#net9}
+N 1210 -440 1210 -400 {lab=#net10}
 N 1050 -370 1170 -370 {lab=VB1}
 N 1050 -170 1170 -170 {lab=VB2}
 N 1010 -540 1010 -500 {lab=VDD}
@@ -57,38 +57,118 @@ N 1110 -190 1110 -170 {lab=VB2}
 N 1110 -200 1110 -190 {lab=VB2}
 N 1110 -390 1110 -370 {lab=VB1}
 N 1110 -400 1110 -390 {lab=VB1}
-N 490 -450 490 -410 {lab=#net13}
-N 690 -450 690 -410 {lab=#net14}
+N 490 -450 490 -410 {lab=#net11}
+N 690 -450 690 -410 {lab=#net12}
 N 530 -380 650 -380 {lab=VPJ}
 N 490 -550 490 -510 {lab=VDD}
 N 690 -550 690 -510 {lab=VDD}
 N 590 -400 590 -380 {lab=VPJ}
 N 590 -410 590 -400 {lab=VPJ}
-N 490 -350 490 -330 {lab=#net9}
-N 490 -330 690 -200 {lab=#net9}
-N 690 -350 690 -330 {lab=#net10}
-N 490 -200 690 -330 {lab=#net10}
-N 910 280 1010 280 {lab=#net5}
-N 1110 340 1210 340 {lab=#net6}
-N 1110 -300 1210 -300 {lab=#net10}
-N 910 -240 1010 -240 {lab=#net9}
-N 1150 -30 1180 -30 {lab=#net15}
-N 840 -30 870 -30 {lab=#net16}
-N 1350 70 1380 70 {lab=#net17}
-N 1040 70 1070 70 {lab=#net18}
-N 910 -100 910 -60 {lab=#net19}
-N 910 -100 1010 -100 {lab=#net19}
-N 1010 -140 1010 -100 {lab=#net19}
-N 1010 -100 1110 -100 {lab=#net19}
-N 1110 -100 1110 -60 {lab=#net19}
-N 910 -0 1110 0 {lab=#net20}
-N 1010 0 1010 180 {lab=#net20}
-N 1110 40 1310 40 {lab=#net21}
-N 1110 100 1110 140 {lab=#net22}
-N 1110 140 1310 140 {lab=#net22}
-N 1310 100 1310 140 {lab=#net22}
-N 1210 140 1210 180 {lab=#net22}
-N 1210 -140 1210 40 {lab=#net21}
+N 490 -350 490 -330 {lab=#net7}
+N 490 -330 690 -200 {lab=#net7}
+N 690 -350 690 -330 {lab=#net8}
+N 490 -200 690 -330 {lab=#net8}
+N 910 280 1010 280 {lab=#net3}
+N 1110 340 1210 340 {lab=#net4}
+N 1110 -300 1210 -300 {lab=#net8}
+N 910 -240 1010 -240 {lab=#net7}
+N 1150 -30 1180 -30 {lab=VB6}
+N 840 -30 870 -30 {lab=VB5}
+N 1350 70 1380 70 {lab=VB6}
+N 1040 70 1070 70 {lab=VB5}
+N 910 -100 910 -60 {lab=#net13}
+N 910 -100 1010 -100 {lab=#net13}
+N 1010 -140 1010 -100 {lab=#net13}
+N 1010 -100 1110 -100 {lab=#net13}
+N 1110 -100 1110 -60 {lab=#net13}
+N 910 -0 1110 0 {lab=#net14}
+N 1010 0 1010 180 {lab=#net14}
+N 1110 40 1310 40 {lab=#net15}
+N 1110 100 1110 140 {lab=#net16}
+N 1110 140 1310 140 {lab=#net16}
+N 1310 100 1310 140 {lab=#net16}
+N 1210 140 1210 180 {lab=#net16}
+N 1210 -140 1210 40 {lab=#net15}
+N 1110 -100 1450 -100 {lab=#net13}
+N 1450 -100 1460 -100 {lab=#net13}
+N 1460 -100 1600 -100 {lab=#net13}
+N 1460 0 1460 40 {lab=#net17}
+N 1460 -100 1460 -60 {lab=#net13}
+N 1460 20 1560 20 {lab=#net17}
+N 1640 -70 1640 20 {lab=OUTP}
+N 1640 -150 1640 -130 {lab=VDD}
+N 1620 20 1640 20 {lab=OUTP}
+N 1640 20 1660 20 {lab=OUTP}
+N 1460 100 1460 140 {lab=#net18}
+N 1460 140 1600 140 {lab=#net18}
+N 1640 20 1640 110 {lab=OUTP}
+N 1640 170 1640 190 {lab=VSS}
+N 1660 20 1860 20 {lab=OUTP}
+N 1450 340 1460 340 {lab=#net16}
+N 1460 340 1600 340 {lab=#net16}
+N 1460 440 1460 480 {lab=#net19}
+N 1460 340 1460 380 {lab=#net16}
+N 1460 460 1560 460 {lab=#net19}
+N 1640 370 1640 460 {lab=OUTN}
+N 1640 290 1640 310 {lab=VDD}
+N 1620 460 1640 460 {lab=OUTN}
+N 1640 460 1660 460 {lab=OUTN}
+N 1460 540 1460 580 {lab=#net20}
+N 1460 580 1600 580 {lab=#net20}
+N 1640 460 1640 550 {lab=OUTN}
+N 1640 610 1640 630 {lab=VSS}
+N 1310 140 1350 140 {lab=#net16}
+N 1350 140 1350 340 {lab=#net16}
+N 1350 340 1450 340 {lab=#net16}
+N 1660 460 1860 460 {lab=OUTN}
+N 110 730 110 770 {lab=#net21}
+N 110 630 110 670 {lab=VDD}
+N 210 780 210 800 {lab=VPJ}
+N 210 770 210 780 {lab=VPJ}
+N 110 830 110 850 {lab=VPJ}
+N 150 800 210 800 {lab=VPJ}
+N 210 800 210 850 {lab=VPJ}
+N 110 850 110 870 {lab=VPJ}
+N 110 970 110 1010 {lab=#net22}
+N 110 1070 110 1110 {lab=VSS}
+N 110 870 110 910 {lab=VPJ}
+N 210 850 210 870 {lab=VPJ}
+N 110 870 210 870 {lab=VPJ}
+N 150 940 210 940 {lab=VCMFB}
+N 350 870 350 1010 {lab=VCMFB}
+N 210 940 350 940 {lab=VCMFB}
+N 530 870 530 1010 {lab=#net23}
+N 350 940 370 940 {lab=VCMFB}
+N 510 940 530 940 {lab=#net23}
+N 350 770 350 810 {lab=OUTP}
+N 350 770 370 770 {lab=OUTP}
+N 530 770 530 810 {lab=#net24}
+N 510 770 530 770 {lab=#net24}
+N 350 1070 350 1110 {lab=OUTN}
+N 350 1110 370 1110 {lab=OUTN}
+N 530 1070 530 1110 {lab=#net25}
+N 510 1110 530 1110 {lab=#net25}
+N 530 1110 550 1110 {lab=#net25}
+N 530 940 550 940 {lab=#net23}
+N 530 770 550 770 {lab=#net24}
+N 330 770 350 770 {lab=OUTP}
+N 310 1110 350 1110 {lab=OUTN}
+N 310 770 330 770 {lab=OUTP}
+N 690 940 710 940 {lab=VB4}
+N 690 770 710 770 {lab=VCM}
+N 690 1110 710 1110 {lab=VCM}
+N 370 770 400 770 {lab=OUTP}
+N 370 940 400 940 {lab=VCMFB}
+N 480 770 510 770 {lab=#net24}
+N 480 1110 510 1110 {lab=#net25}
+N 480 940 510 940 {lab=#net23}
+N 370 1110 400 1110 {lab=OUTN}
+N 550 770 580 770 {lab=#net24}
+N 550 940 580 940 {lab=#net23}
+N 550 1110 580 1110 {lab=#net25}
+N 660 770 690 770 {lab=VCM}
+N 660 940 690 940 {lab=VB4}
+N 660 1110 690 1110 {lab=VCM}
 C {sky130_fd_pr/nfet_g5v0d10v5.sym} 470 -30 0 0 {name=M3
 W=1
 L=0.5
@@ -420,3 +500,138 @@ C {lab_pin.sym} 840 -30 3 0 {name=p18 sig_type=std_logic lab=VB5}
 C {lab_pin.sym} 1040 70 3 0 {name=p19 sig_type=std_logic lab=VB5}
 C {lab_pin.sym} 1180 -30 1 0 {name=p20 sig_type=std_logic lab=VB6}
 C {lab_pin.sym} 1380 70 1 0 {name=p21 sig_type=std_logic lab=VB6}
+C {lab_pin.sym} 140 -170 0 0 {name=p22 sig_type=std_logic lab=VB1T}
+C {lab_pin.sym} 660 110 2 0 {name=p23 sig_type=std_logic lab=VB4T}
+C {sky130_fd_pr/cap_mim_m3_1.sym} 1460 -30 0 0 {name=CZ1 model=cap_mim_m3_1 W=1 L=1 MF=1 spiceprefix=X}
+C {sky130_fd_pr/cap_mim_m3_1.sym} 1460 70 2 1 {name=CZ2 model=cap_mim_m3_1 W=1 L=1 MF=1 spiceprefix=X}
+C {sky130_fd_pr/pfet_g5v0d10v5.sym} 1620 -100 0 0 {name=M17
+W=1
+L=0.5
+nf=1
+mult=1
+ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
+pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
+as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
+ps="expr('2*int((@nf + 2)/2) * (@W / @nf + 0.29)')"
+nrd="expr('0.29 / @W ')" nrs="expr('0.29 / @W ')"
+sa=0 sb=0 sd=0
+model=pfet_g5v0d10v5
+spiceprefix=X
+}
+C {sky130_fd_pr/res_high_po_1p41.sym} 1590 20 1 0 {name=RZ1
+L=1.41
+model=res_high_po_1p41
+spiceprefix=X
+mult=1}
+C {lab_pin.sym} 1640 -150 0 0 {name=p24 sig_type=std_logic lab=VDD}
+C {lab_pin.sym} 1860 20 2 0 {name=p25 sig_type=std_logic lab=OUTP}
+C {sky130_fd_pr/nfet_g5v0d10v5.sym} 1620 140 0 0 {name=M18
+W=1
+L=0.5
+nf=1
+mult=1
+ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
+pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
+as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
+ps="expr('2*int((@nf + 2)/2) * (@W / @nf + 0.29)')"
+nrd="expr('0.29 / @W ')" nrs="expr('0.29 / @W ')"
+sa=0 sb=0 sd=0
+model=nfet_g5v0d10v5
+spiceprefix=X
+}
+C {lab_pin.sym} 1640 190 0 0 {name=p26 sig_type=std_logic lab=VSS}
+C {sky130_fd_pr/cap_mim_m3_1.sym} 1460 410 0 0 {name=CZ3 model=cap_mim_m3_1 W=1 L=1 MF=1 spiceprefix=X}
+C {sky130_fd_pr/cap_mim_m3_1.sym} 1460 510 2 1 {name=CZ4 model=cap_mim_m3_1 W=1 L=1 MF=1 spiceprefix=X}
+C {sky130_fd_pr/pfet_g5v0d10v5.sym} 1620 340 0 0 {name=M19
+W=1
+L=0.5
+nf=1
+mult=1
+ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
+pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
+as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
+ps="expr('2*int((@nf + 2)/2) * (@W / @nf + 0.29)')"
+nrd="expr('0.29 / @W ')" nrs="expr('0.29 / @W ')"
+sa=0 sb=0 sd=0
+model=pfet_g5v0d10v5
+spiceprefix=X
+}
+C {sky130_fd_pr/res_high_po_1p41.sym} 1590 460 1 0 {name=RZ2
+L=1.41
+model=res_high_po_1p41
+spiceprefix=X
+mult=1}
+C {lab_pin.sym} 1640 290 0 0 {name=p27 sig_type=std_logic lab=VDD}
+C {sky130_fd_pr/nfet_g5v0d10v5.sym} 1620 580 0 0 {name=M20
+W=1
+L=0.5
+nf=1
+mult=1
+ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
+pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
+as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
+ps="expr('2*int((@nf + 2)/2) * (@W / @nf + 0.29)')"
+nrd="expr('0.29 / @W ')" nrs="expr('0.29 / @W ')"
+sa=0 sb=0 sd=0
+model=nfet_g5v0d10v5
+spiceprefix=X
+}
+C {lab_pin.sym} 1640 630 0 0 {name=p28 sig_type=std_logic lab=VSS}
+C {lab_pin.sym} 1860 460 2 0 {name=p29 sig_type=std_logic lab=OUTN}
+C {sky130_fd_pr/pfet_g5v0d10v5.sym} 130 800 0 1 {name=M44
+W=1
+L=0.5
+nf=1
+mult=1
+ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
+pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
+as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
+ps="expr('2*int((@nf + 2)/2) * (@W / @nf + 0.29)')"
+nrd="expr('0.29 / @W ')" nrs="expr('0.29 / @W ')"
+sa=0 sb=0 sd=0
+model=pfet_g5v0d10v5
+spiceprefix=X
+}
+C {res.sym} 110 700 0 0 {name=R19
+value=1k
+footprint=1206
+device=resistor
+m=1}
+C {lab_pin.sym} 110 630 2 0 {name=p30 sig_type=std_logic lab=VDD}
+C {lab_pin.sym} 210 770 1 0 {name=p31 sig_type=std_logic lab=VPJ}
+C {sky130_fd_pr/nfet_g5v0d10v5.sym} 130 940 0 1 {name=M43
+W=1
+L=0.5
+nf=1
+mult=1
+ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
+pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
+as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
+ps="expr('2*int((@nf + 2)/2) * (@W / @nf + 0.29)')"
+nrd="expr('0.29 / @W ')" nrs="expr('0.29 / @W ')"
+sa=0 sb=0 sd=0
+model=nfet_g5v0d10v5
+spiceprefix=X
+}
+C {res.sym} 110 1040 0 0 {name=R18
+value=1k
+footprint=1206
+device=resistor
+m=1}
+C {lab_pin.sym} 110 1110 2 0 {name=p32 sig_type=std_logic lab=VSS}
+C {lab_pin.sym} 210 940 3 0 {name=p33 sig_type=std_logic lab=VCMFB}
+C {sky130_fd_pr/cap_mim_m3_1.sym} 350 840 2 1 {name=C1a model=cap_mim_m3_1 W=1 L=1 MF=1 spiceprefix=X}
+C {sky130_fd_pr/cap_mim_m3_1.sym} 350 1040 0 0 {name=C1b model=cap_mim_m3_1 W=1 L=1 MF=1 spiceprefix=X}
+C {sky130_fd_pr/cap_mim_m3_1.sym} 530 840 2 1 {name=C2a model=cap_mim_m3_1 W=1 L=1 MF=1 spiceprefix=X}
+C {sky130_fd_pr/cap_mim_m3_1.sym} 530 1040 0 0 {name=C2b model=cap_mim_m3_1 W=1 L=1 MF=1 spiceprefix=X}
+C {lab_pin.sym} 310 770 1 0 {name=p34 sig_type=std_logic lab=OUTP}
+C {lab_pin.sym} 310 1110 3 0 {name=p35 sig_type=std_logic lab=OUTN}
+C {lab_pin.sym} 710 770 2 0 {name=p36 sig_type=std_logic lab=VCM}
+C {lab_pin.sym} 710 1110 2 0 {name=p37 sig_type=std_logic lab=VCM}
+C {lab_pin.sym} 710 940 2 0 {name=p38 sig_type=std_logic lab=VB4}
+C {/foss/designs/sky130_spma_ip__bio-tia/schematics/tg.sym} 450 650 2 1 {name=S1 l=0.5u wp=3u wn=1u mp=1 mn=1}
+C {/foss/designs/sky130_spma_ip__bio-tia/schematics/tg.sym} 630 650 2 1 {name=S2 l=0.5u wp=3u wn=1u mp=1 mn=1}
+C {/foss/designs/sky130_spma_ip__bio-tia/schematics/tg.sym} 450 820 2 1 {name=S3 l=0.5u wp=3u wn=1u mp=1 mn=1}
+C {/foss/designs/sky130_spma_ip__bio-tia/schematics/tg.sym} 630 820 2 1 {name=S4 l=0.5u wp=3u wn=1u mp=1 mn=1}
+C {/foss/designs/sky130_spma_ip__bio-tia/schematics/tg.sym} 450 990 2 1 {name=S5 l=0.5u wp=3u wn=1u mp=1 mn=1}
+C {/foss/designs/sky130_spma_ip__bio-tia/schematics/tg.sym} 630 990 2 1 {name=S6 l=0.5u wp=3u wn=1u mp=1 mn=1}
