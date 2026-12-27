@@ -1,0 +1,78 @@
+#--------------------------------------------------------------
+# CACE datasheet: 2-bit_rheostat
+# Run it with scripts/characterize.py. The conditions below are the full PVT set;
+# the script reduces them for the typ profile.
+#--------------------------------------------------------------
+name:           2-bit_rheostat
+description:    "Feedback resistor with four one-hot steps: 25k, 100k, 350k, 1M"
+PDK:            sky130B
+
+cace_format:    5.2
+
+authorship:
+  designer:         James Patrick
+  creation_date:    December 27, 2026
+  license:          Apache-2.0
+
+paths:
+  root:             ..
+  schematic:        schematics
+  netlist:          cace/netlist
+  documentation:    cace/_docs/2-bit_rheostat
+  templates:        cace/templates/2-bit_rheostat
+  runs:             runs
+
+pins:
+  AVSS: {description: "Analog ground", type: ground, direction: inout}
+  IN: {description: "Sensitive side, to the OTA input", type: signal, direction: input}
+  S1: {description: "Select 1, 3.3 V", type: signal, direction: input}
+  S2: {description: "Select 2, 3.3 V", type: signal, direction: input}
+  S3: {description: "Select 3, 3.3 V", type: signal, direction: input}
+  S4: {description: "Select 4, 3.3 V", type: signal, direction: input}
+  AVDD: {description: "Analog supply, 3.3 V", type: power, direction: inout}
+  OUT: {description: "Switch side, to the OTA output", type: signal, direction: output}
+
+default_conditions:
+  vdd: {description: "Analog supply; VCM is VDD/2", display: "VDD", unit: "V", typical: 3.3}
+  code: {description: "0..3 = 25k, 100k, 350k, 1M", display: "Code", typical: 0}
+  corner: {description: "Process corner", display: "Corner", typical: tt}
+  temperature: {description: "Temperature", display: "Temp", unit: "°C", typical: 27}
+
+parameters:
+  resistance:
+    display: "Resistance"
+    description: "OUT swept by +-0.775 V around VDD/2"
+    spec:
+      R_MID:
+        display: "Resistance"
+        unit: "kΩ"
+        minimum: {value: any}
+        typical: {value: any}
+        maximum: {value: any}
+      R_ERR:
+        display: "Error from the nominal value"
+        unit: "%"
+        minimum: {value: any}
+        typical: {value: any}
+        maximum: {value: any}
+      R_NL:
+        display: "Change over the output swing"
+        unit: "%"
+        minimum: {value: any}
+        typical: {value: any}
+        maximum: {value: any}
+    tool:
+      ngspice:
+        template: dc_r.sch
+        format: ascii
+        suffix: .data
+        variables: [R_MID, R_ERR, R_NL]
+    plot:
+      resistance_R_ERR_vs_code: {type: xyplot, xaxis: code, yaxis: R_ERR, limits: auto}
+      resistance_R_NL_vs_code: {type: xyplot, xaxis: code, yaxis: R_NL, limits: auto}
+    conditions:
+      code: {enumerate: [0, 1, 2, 3]}
+      corner: {enumerate: [tt, ss, ff, sf, fs]}
+      vdd: {minimum: 3.0, typical: 3.3, maximum: 3.6}
+      temperature: {minimum: -40, typical: 27, maximum: 85}
+

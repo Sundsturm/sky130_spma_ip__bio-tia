@@ -66,27 +66,27 @@ N 380 640 390 640 {lab=NS1}
 N 390 600 390 640 {lab=NS1}
 N 390 600 400 600 {lab=NS1}
 N 580 640 600 640 {lab=NS2}
-C {sky130_fd_pr/cap_mim_m3_1.sym} 120 50 3 0 {name=C1 model=cap_mim_m3_1 W=\{WL\} L=\{WL\} MF=1 spiceprefix=X}
-C {tg.sym} 280 290 0 0 {name=x1 l=0.5u wp=3u wn=1u mp=1 mn=1}
-C {tg.sym} 270 540 0 0 {name=x2 l=0.5u wp=3u wn=1u mp=1 mn=1}
+C {sky130_fd_pr/cap_mim_m3_1.sym} 120 50 3 0 {name=C1 model=cap_mim_m3_1 W=24.85 L=24.85 MF=4 spiceprefix=X}
+C {tg.sym} 280 290 0 0 {name=x1 l=0.5 wp=3 wn=1 mp=1 mn=1}
+C {tg.sym} 270 540 0 0 {name=x2 l=0.5 wp=3 wn=1 mp=1 mn=1}
 C {ipin.sym} 0 50 0 0 {name=p1 lab=IN}
 C {opin.sym} 400 50 0 0 {name=p2 lab=OUT}
 C {ipin.sym} 230 90 0 0 {name=p3 lab=S1}
 C {ipin.sym} 220 340 0 0 {name=p4 lab=S2}
-C {sky130_fd_pr/cap_mim_m3_1.sym} 120 170 3 0 {name=C2 model=cap_mim_m3_1 W=\{WL\} L=\{WL\} MF=1 spiceprefix=X}
-C {sky130_fd_pr/cap_mim_m3_1.sym} 120 290 3 0 {name=C3 model=cap_mim_m3_1 W=\{WL\} L=\{WL\} MF=1 spiceprefix=X}
-C {sky130_fd_pr/cap_mim_m3_1.sym} 120 420 3 0 {name=C4 model=cap_mim_m3_1 W=\{WL\} L=\{WL\} MF=1 spiceprefix=X}
-C {sky130_fd_pr/cap_mim_m3_1.sym} 120 550 3 0 {name=C5 model=cap_mim_m3_1 W=\{WL\} L=\{WL\} MF=1 spiceprefix=X}
-C {sky130_fd_pr/cap_mim_m3_1.sym} 120 680 3 0 {name=C6 model=cap_mim_m3_1 W=\{WL\} L=\{WL\} MF=1 spiceprefix=X}
-C {sky130_fd_pr/cap_mim_m3_1.sym} 120 800 3 0 {name=C7 model=cap_mim_m3_1 W=\{WL\} L=\{WL\} MF=1 spiceprefix=X}
+C {sky130_fd_pr/cap_mim_m3_1.sym} 120 170 3 0 {name=C2 model=cap_mim_m3_1 W=24.85 L=24.85 MF=4 spiceprefix=X}
+C {sky130_fd_pr/cap_mim_m3_1.sym} 120 290 3 0 {name=C3 model=cap_mim_m3_1 W=24.85 L=24.85 MF=4 spiceprefix=X}
+C {sky130_fd_pr/cap_mim_m3_1.sym} 120 420 3 0 {name=C4 model=cap_mim_m3_1 W=24.85 L=24.85 MF=4 spiceprefix=X}
+C {sky130_fd_pr/cap_mim_m3_1.sym} 120 550 3 0 {name=C5 model=cap_mim_m3_1 W=24.85 L=24.85 MF=4 spiceprefix=X}
+C {sky130_fd_pr/cap_mim_m3_1.sym} 120 680 3 0 {name=C6 model=cap_mim_m3_1 W=24.85 L=24.85 MF=4 spiceprefix=X}
+C {sky130_fd_pr/cap_mim_m3_1.sym} 120 800 3 0 {name=C7 model=cap_mim_m3_1 W=24.85 L=24.85 MF=4 spiceprefix=X}
 C {ipin.sym} 350 90 2 0 {name=p5 lab=AVDD}
 C {ipin.sym} 350 250 2 0 {name=p6 lab=AVSS}
 C {lab_pin.sym} 280 270 2 0 {name=p7 sig_type=std_logic lab=NS1}
 C {lab_pin.sym} 270 520 2 0 {name=p8 sig_type=std_logic lab=NS2}
 C {lab_pin.sym} 350 500 2 0 {name=p9 sig_type=std_logic lab=AVSS}
 C {lab_pin.sym} 350 340 2 0 {name=p10 sig_type=std_logic lab=AVDD}
-C {inv.sym} 330 670 0 0 {name=x3 l=0.5u wp=3u wn=1u mp=1 mn=1}
-C {inv.sym} 530 670 0 0 {name=x4 l=0.5u wp=3u wn=1u mp=1 mn=1}
+C {inv.sym} 330 670 0 0 {name=x3 l=0.5 wp=3 wn=1 mp=1 mn=1}
+C {inv.sym} 530 670 0 0 {name=x4 l=0.5 wp=3 wn=1 mp=1 mn=1}
 C {lab_pin.sym} 260 730 0 0 {name=p11 sig_type=std_logic lab=AVSS}
 C {lab_pin.sym} 260 550 0 0 {name=p12 sig_type=std_logic lab=AVDD}
 C {lab_pin.sym} 240 640 0 0 {name=p13 sig_type=std_logic lab=S1}

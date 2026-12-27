@@ -3,7 +3,7 @@ G {}
 K {type=subcircuit
 format="@name @pinlist @symname l=@l wp=@wp wn=@wn mp=@mp mn=@mn"
 spectre_format="@name ( @pinlist ) @symname"
-template="name=x1 l=0.5u wp=3u wn=1u mp=1 mn=1"
+template="name=x1 l=0.5 wp=3 wn=1 mp=1 mn=1"
 }
 V {}
 S {}

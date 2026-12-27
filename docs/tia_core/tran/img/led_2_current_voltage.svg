@@ -1,0 +1,118 @@
+<?xml version="1.0" standalone="yes"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1"
+  width="100%" height="100%" viewBox="0 0 1024 768"
+  style="fill: none; font-family: Helvetica;
+ font: Helvetica;
+">
+
+<!-- Creator: NGspice -->
+
+<rect x="0" y="0" width="1024" height="768" fill="white" stroke="none"/>
+<text stroke="none" fill="black" font-size="16" x="358" y="752">
+ms
+</text>
+<text transform="rotate(-90, 20, 419)"  stroke="none" fill="black" font-size="16" x="20" y="419">
+"uA, V"
+</text>
+<text stroke="none" fill="black" font-size="16" x="10" y="16">
+tran1: "Photocurrent after DC cancel [uA] and output voltage [V]"
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M75 704l0 -640"/>
+<text stroke="none" fill="black" font-size="16" x="55" y="728">
+1.50
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M174 704l0 -640"/>
+<text stroke="none" fill="black" font-size="16" x="154" y="728">
+1.60
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M273 704l0 -640"/>
+<text stroke="none" fill="black" font-size="16" x="253" y="728">
+1.70
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M372 704l0 -640"/>
+<text stroke="none" fill="black" font-size="16" x="352" y="728">
+1.80
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M471 704l0 -640"/>
+<text stroke="none" fill="black" font-size="16" x="451" y="728">
+1.90
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M570 704l0 -640"/>
+<text stroke="none" fill="black" font-size="16" x="550" y="728">
+2.00
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M669 704l0 -640"/>
+<text stroke="none" fill="black" font-size="16" x="649" y="728">
+2.10
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M768 704l0 -640"/>
+<text stroke="none" fill="black" font-size="16" x="748" y="728">
+2.20
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M867 704l0 -640"/>
+<text stroke="none" fill="black" font-size="16" x="847" y="728">
+2.30
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M966 704l0 -640"/>
+<text stroke="none" fill="black" font-size="16" x="946" y="728">
+2.40
+</text>
+<text stroke="none" fill="black" font-size="16" x="614" y="752">
+     
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M75 704l891 0"/>
+<text stroke="none" fill="black" font-size="16" x="33" y="712">
+-1.0
+</text>
+<path stroke="black" d="M75 624l891 0"/>
+<text stroke="none" fill="black" font-size="16" x="43" y="632">
+0.0
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M75 544l891 0"/>
+<text stroke="none" fill="black" font-size="16" x="43" y="552">
+1.0
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M75 464l891 0"/>
+<text stroke="none" fill="black" font-size="16" x="43" y="472">
+2.0
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M75 384l891 0"/>
+<text stroke="none" fill="black" font-size="16" x="43" y="392">
+3.0
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M75 304l891 0"/>
+<text stroke="none" fill="black" font-size="16" x="43" y="312">
+4.0
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M75 224l891 0"/>
+<text stroke="none" fill="black" font-size="16" x="43" y="232">
+5.0
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M75 144l891 0"/>
+<text stroke="none" fill="black" font-size="16" x="43" y="152">
+6.0
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M75 64l891 0"/>
+<text stroke="none" fill="black" font-size="16" x="43" y="72">
+7.0
+</text>
+<text stroke="none" fill="black" font-size="16" x="10" y="32">
+     
+</text>
+<path stroke="red" d="M445 23l44 0"/>
+<text stroke="none" fill="black" font-size="16" x="499" y="32">
+i_signal_ua
+</text>
+<path stroke="red" d="M75 624l99 0 0 -188 1 -104 0 -105 98 0M273 340l0 -113M273 340l1 109M274 624l0 -175M274 624l98 0 0 -188 1 -104 0 -105 98 0M471 340l0 -113M471 340l1 110M472 624l0 -174M472 624l98 0 0 -188 1 -104 0 -105 98 0M669 341l0 -114"/>
+<path stroke="red" d="M669 341l1 110M670 624l0 -173M670 624l98 0 0 -188 1 -104 0 -105 98 0M867 341l0 -114M867 341l1 110M868 624l0 -173M868 624l98 0"/>
+<path stroke="blue" d="M75 23l44 0"/>
+<text stroke="none" fill="black" font-size="16" x="129" y="32">
+v_out_v
+</text>
+<path stroke="blue" d="M75 624l99 0 0 -1 1 -2 0 -9 1 -7 0 -16 1 -12 1 -13 1 -9 1 -5 1 -4 1 -2 2 -2 2 0 1 -1 27 0M214 542l0 -1 39 0M253 542l0 -1 20 0 1 1M274 553l0 -11M274 553l1 8M275 577l0 -16M275 577l2 24 1 9 1 6 1 3 1 2 2 2 1 0 1 1 87 0 0 -1"/>
+<path stroke="blue" d="M372 623l1 -2 0 -9 1 -7 0 -16 1 -12 1 -13 1 -9 1 -5 1 -4 1 -2 2 -2 2 0 1 -1 27 0M412 542l0 -1 39 0M451 542l0 -1 20 0 1 1M472 553l0 -11M472 553l1 8M473 577l0 -16M473 577l2 24 1 9 1 6 1 3 1 2 2 2 1 0 1 1 87 0 0 -1 1 -2 0 -9"/>
+<path stroke="blue" d="M571 612l1 -7 0 -16 1 -12 1 -13 1 -9 1 -5 1 -4 1 -2 2 -2 2 0 1 -1 27 0M610 542l0 -1 39 0M649 542l0 -1 20 0 1 1M670 553l0 -11M670 553l1 8M671 577l0 -16M671 577l2 24 1 9 1 6 1 3 1 2 2 2 1 0 1 1 87 0 0 -1 1 -2 0 -9 1 -7 0 -16"/>
+<path stroke="blue" d="M770 589l1 -12 1 -13 1 -9 1 -5 1 -4 1 -2 2 -2 2 0 1 -1 27 0M808 542l0 -1 39 0M847 542l0 -1 20 0 1 1M868 553l0 -11M868 553l1 8M869 576l0 -15M869 576l1 13 1 12 1 9 1 6 1 3 1 2 2 2 1 0 1 1 87 0"/>
+</svg>

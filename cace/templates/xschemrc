@@ -1,0 +1,3 @@
+# Start xschem in this directory, for example: cd cace/templates && xschem tia_core/ac.sch
+source $env(PDK_ROOT)/$env(PDK)/libs.tech/xschem/xschemrc
+append XSCHEM_LIBRARY_PATH :[file normalize [file dirname [info script]]/../../schematics]

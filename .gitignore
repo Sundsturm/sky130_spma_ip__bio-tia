@@ -25,3 +25,9 @@ sim_build/
 /macros/counter/testbenches/xschem/simulations
 /macros/counter/flow/final
 /macros/counter/fpga/*/build/
+
+# CACE (scripts/characterize.py)
+/cace/netlist/
+/cace/_docs/
+/cace/.*.yaml
+/cace/templates/tia_core/2-bit_*.sym

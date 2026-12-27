@@ -1,0 +1,3 @@
+# xschem reads this file when you start it in the project root.
+# It gives the same library paths and simulation directory as testbenches/xschem.
+source [file join [file dirname [file normalize [info script]]] testbenches/xschem/xschemrc]

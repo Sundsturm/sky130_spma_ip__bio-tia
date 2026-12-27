@@ -1,0 +1,85 @@
+# Cell registry for scripts/characterize.py. Paths are relative to the repository root.
+#   title      heading in the documents
+#   datasheet  CACE datasheet (pins, conditions, specifications)
+#   docs       output directory for the generated results
+#   uses       cells whose netlists the testbenches of this cell include
+#   start      testbench that gives the DC start values (simulated power-up)
+#   bode       xschem testbench for --bode
+#   tran       xschem testbenches for --tran, with the text, values and plots of the page
+#   layout     GDS file, or TBA
+# To add a block (IDAC, clock generator, chopper, top level): add its CACE datasheet and one entry here.
+2-bit_rheostat:
+  title: 2-bit feedback rheostat
+  datasheet: cace/2-bit_rheostat.yaml
+  docs: docs/2-bit_rheostat
+  layout: TBA
+2-bit_varcap:
+  title: 2-bit feedback capacitor
+  datasheet: cace/2-bit_varcap.yaml
+  docs: docs/2-bit_varcap
+  layout: TBA
+tia_core:
+  title: TIA core (class-AB OTA)
+  datasheet: cace/tia_core.yaml
+  docs: docs/tia_core
+  uses: [2-bit_rheostat, 2-bit_varcap]
+  start: power_up
+  bode: testbenches/xschem/tb_tia_core_bode.sch
+  tran:
+    - testbench: testbenches/xschem/tb_tia_core_ppg.sch
+      title: "Light to voltage: PPG heartbeat"
+      text: |
+        A BPW34 photodiode receives 20 µW of constant light and a pulse of 1 µW at 72 beats per minute.
+        The pulse shape is synthetic. The real feedback banks are set to RF_SEL = 11 (1 MΩ) and CF_SEL = 00 (5 pF).
+        An ideal current source cancels the constant light, because the IDAC is TBA. The CMFB is ideal.
+
+        The second plot shows the current in µA and the voltage in V on the same axis. The voltage is OUTN − OUTP, because OUTP decreases when the light increases.
+        The expected gain is 2 × R_F.
+
+        Photodiode model: 72 pF and 2 nA dark current are typical values from the OSRAM BPW 34 B datasheet.
+        The sensitivity of 0.62 A/W and the shunt resistance of 1 GΩ are assumptions.
+        The simulation does not include noise. Thus the output of the real circuit has more noise than the plot.
+      values:
+        i_pp_uA: [Photocurrent after DC cancel (peak-to-peak), µA]
+        v_pp_V: [Output voltage (peak-to-peak), V]
+        gain_Mohm: [Gain, MΩ]
+        cm_err_mV: [Output common-mode error, mV]
+        out_min_V: [Minimum of OUTP and OUTN, V]
+        out_max_V: [Maximum of OUTP and OUTN, V]
+      plots:
+        ppg_1_light.svg: Light power
+        ppg_2_current_voltage.svg: Current and voltage
+        ppg_3_outputs.svg: Outputs
+    - testbench: testbenches/xschem/tb_tia_core_led.sch
+      title: "Light to voltage: LED pulses with the clocked CMFB"
+      text: |
+        The photodiode receives 5 µW of constant light and LED pulses of 8 µW. Each pulse is 100 µs long.
+        The feedback banks are set to RF_SEL = 01 (100 kΩ) and CF_SEL = 10 (25 pF).
+        The SC-CMFB operates with non-overlapping clocks at 25 kHz. The pulses start after the power-up is complete.
+        The photodiode model and the ideal cancel current are the same as in the PPG test.
+      values:
+        i_pp_uA: [Photocurrent step, µA]
+        v_pp_V: [Output voltage step, V]
+        gain_Mohm: [Gain, MΩ]
+        t_rise_us: [Rise time from 10 % to 90 %, µs]
+        cm_err_mV: [Output common-mode error, mV]
+        out_min_V: [Minimum of OUTP and OUTN after the power-up, V]
+        out_max_V: [Maximum of OUTP and OUTN after the power-up, V]
+      plots:
+        led_1_light.svg: Light power
+        led_2_current_voltage.svg: Current and voltage
+        led_3_outputs.svg: Outputs
+    - testbench: testbenches/xschem/tb_tia_core_tran.sch
+      title: Power-up and step
+      text: |
+        The supply increases to 3.3 V in 100 µs. The SC-CMFB operates with non-overlapping clocks at 25 kHz.
+        At 2 ms, an input current of 0.5 µA gives a step of 1 V. R_F and C_F are ideal parts of 1 MΩ and 5 pF.
+      values:
+        t_start_ms: [Time until the output common mode is within 20 mV of its final value, ms]
+        cm_err_mV: [Output common-mode error, mV]
+        step_V: [Output step, V]
+        t_rise_us: [Rise time from 10 % to 90 %, µs]
+      plots:
+        tran_1_power_up.svg: Power-up
+        tran_2_step.svg: Step
+  layout: TBA

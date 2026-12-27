@@ -112,59 +112,59 @@ N -630 -210 -580 -210 {lab=AVDD}
 N -630 -290 -630 -210 {lab=AVDD}
 N -670 -30 -580 -30 {lab=AVSS}
 C {sky130_fd_pr/res_xhigh_po_0p69.sym} -640 -660 1 0 {name=R1
-L=\{L1\}
+L=7.925
 model=res_xhigh_po_0p69
 spiceprefix=X
 mult=1}
 C {sky130_fd_pr/res_xhigh_po_0p69.sym} -540 -660 1 0 {name=R2
-L=\{L2\}
+L=23.77
 model=res_xhigh_po_0p69
 spiceprefix=X
 mult=1}
 C {sky130_fd_pr/res_xhigh_po_0p69.sym} -450 -660 1 0 {name=R3
-L=\{L3\}
+L=39.62
 model=res_xhigh_po_0p69
 spiceprefix=X
 mult=1}
 C {sky130_fd_pr/res_xhigh_po_0p69.sym} -370 -660 1 0 {name=R4
-L=\{L3\}
+L=39.62
 model=res_xhigh_po_0p69
 spiceprefix=X
 mult=1}
 C {sky130_fd_pr/res_xhigh_po_0p69.sym} 130 -660 1 0 {name=R8
-L=\{L3\}
+L=39.62
 model=res_xhigh_po_0p69
 spiceprefix=X
 mult=1}
 C {sky130_fd_pr/res_xhigh_po_0p69.sym} -110 -660 1 0 {name=R5
-L=\{L3\}
+L=39.62
 model=res_xhigh_po_0p69
 spiceprefix=X
 mult=1}
 C {sky130_fd_pr/res_xhigh_po_0p69.sym} -30 -660 1 0 {name=R6
-L=\{L3\}
+L=39.62
 model=res_xhigh_po_0p69
 spiceprefix=X
 mult=1}
 C {sky130_fd_pr/res_xhigh_po_0p69.sym} 50 -660 1 0 {name=R7
-L=\{L3\}
+L=39.62
 model=res_xhigh_po_0p69
 spiceprefix=X
 mult=1}
 C {sky130_fd_pr/res_xhigh_po_0p69.sym} -190 -660 1 0 {name=R9
-L=\{L2\}
+L=23.77
 model=res_xhigh_po_0p69
 spiceprefix=X
 mult=1}
 C {sky130_fd_pr/res_xhigh_po_0p69.sym} -270 -660 1 0 {name=R10
-L=\{L2\}
+L=23.77
 model=res_xhigh_po_0p69
 spiceprefix=X
 mult=1}
-C {tg.sym} -470 -430 3 1 {name=x1 l=0.5u wp=3u wn=1u mp=1 mn=1}
-C {tg.sym} -380 -290 3 1 {name=x2 l=0.5u wp=3u wn=1u mp=1 mn=1}
-C {tg.sym} -200 -430 3 1 {name=x3 l=0.5u wp=3u wn=1u mp=1 mn=1}
-C {tg.sym} 300 -430 3 1 {name=x4 l=0.5u wp=3u wn=1u mp=1 mn=1}
+C {tg.sym} -470 -430 3 1 {name=x1 l=0.5 wp=3 wn=1 mp=1 mn=1}
+C {tg.sym} -380 -290 3 1 {name=x2 l=0.5 wp=3 wn=1 mp=1 mn=1}
+C {tg.sym} -200 -430 3 1 {name=x3 l=0.5 wp=3 wn=1 mp=1 mn=1}
+C {tg.sym} 300 -430 3 1 {name=x4 l=0.5 wp=3 wn=1 mp=1 mn=1}
 C {ipin.sym} -700 -660 0 0 {name=p2 lab=IN}
 C {lab_pin.sym} -530 -510 0 0 {name=p3 sig_type=std_logic lab=NS1}
 C {lab_pin.sym} -260 -510 0 0 {name=p4 sig_type=std_logic lab=NS3}
@@ -181,15 +181,15 @@ C {lab_pin.sym} -250 -430 2 0 {name=p13 sig_type=std_logic lab=AVSS}
 C {lab_pin.sym} -420 -290 2 0 {name=p14 sig_type=std_logic lab=AVSS}
 C {lab_pin.sym} 250 -430 2 0 {name=p15 sig_type=std_logic lab=AVSS}
 C {ipin.sym} -680 -290 0 0 {name=p16 lab=AVDD}
-C {inv.sym} -570 -90 0 0 {name=x5 l=0.5u wp=3u wn=1u mp=1 mn=1}
-C {inv.sym} -360 -90 0 0 {name=x6 l=0.5u wp=3u wn=1u mp=1 mn=1}
+C {inv.sym} -570 -90 0 0 {name=x5 l=0.5 wp=3 wn=1 mp=1 mn=1}
+C {inv.sym} -360 -90 0 0 {name=x6 l=0.5 wp=3 wn=1 mp=1 mn=1}
 C {lab_pin.sym} -670 -120 0 0 {name=p17 sig_type=std_logic lab=S1}
 C {lab_pin.sym} -500 -160 2 0 {name=p18 sig_type=std_logic lab=NS1}
 C {lab_pin.sym} -450 -120 0 0 {name=p19 sig_type=std_logic lab=S2}
-C {inv.sym} -160 -90 0 0 {name=x7 l=0.5u wp=3u wn=1u mp=1 mn=1}
+C {inv.sym} -160 -90 0 0 {name=x7 l=0.5 wp=3 wn=1 mp=1 mn=1}
 C {lab_pin.sym} -290 -160 2 0 {name=p20 sig_type=std_logic lab=NS2}
 C {lab_pin.sym} -250 -120 0 0 {name=p21 sig_type=std_logic lab=S3}
-C {inv.sym} 40 -90 0 0 {name=x8 l=0.5u wp=3u wn=1u mp=1 mn=1}
+C {inv.sym} 40 -90 0 0 {name=x8 l=0.5 wp=3 wn=1 mp=1 mn=1}
 C {lab_pin.sym} -50 -120 0 0 {name=p22 sig_type=std_logic lab=S4}
 C {lab_pin.sym} -90 -160 2 0 {name=p23 sig_type=std_logic lab=NS3}
 C {lab_pin.sym} 110 -120 2 0 {name=p24 sig_type=std_logic lab=NS4}

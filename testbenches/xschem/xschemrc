@@ -33,7 +33,7 @@ if {![llength [info commands save_params]]} {
 }
 
 # Source top-level schematic xschemrc to pull in canonical library paths and macro libraries.
-source [file normalize [file join [file dirname [info script]] ../../schematic/xschem/xschemrc]]
+source [file normalize [file join [file dirname [info script]] ../../schematics/xschemrc]]
 
 # Pin the netlist directory to the simulations folder of the loaded schematic
 if {![llength [info commands pin_netlist_dir]]} {
