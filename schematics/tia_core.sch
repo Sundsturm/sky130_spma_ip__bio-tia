@@ -12,8 +12,11 @@ L 4 0 -640 0 1240 {}
 L 4 -0 -1440 0 -640 {}
 L 4 0 -1440 2040 -1440 {}
 L 4 2040 -1440 2040 -640 {}
+L 4 1520 -1440 1520 -640 {}
+P 4 1 1750 -1270 {}
 T {TIA Core} 20 -620 0 0 0.4 0.4 {}
 T {Bias Network} 20 -1420 0 0 0.4 0.4 {}
+T {Ports} 1540 -1420 0 0 0.4 0.4 {}
 N 190 -120 190 -60 {lab=#net1}
 N 190 -120 290 -120 {lab=#net1}
 N 290 -120 390 -120 {lab=#net1}
@@ -246,18 +249,18 @@ N 1720 340 1740 340 {lab=VDD}
 N 170 940 190 940 {lab=VSS}
 N 170 800 190 800 {lab=VDD}
 N 170 -990 190 -990 {lab=VSS}
-N 230 -990 270 -990 {lab=IBIAS}
-N 270 -1030 270 -990 {lab=IBIAS}
-N 190 -1030 270 -1030 {lab=IBIAS}
-N 190 -1030 190 -1020 {lab=IBIAS}
-N 270 -1030 470 -1030 {lab=IBIAS}
+N 230 -990 270 -990 {lab=VB4}
+N 270 -1030 270 -990 {lab=VB4}
+N 190 -1030 270 -1030 {lab=VB4}
+N 190 -1030 190 -1020 {lab=VB4}
+N 270 -1030 470 -1030 {lab=VB4}
 N 190 -860 190 -820 {lab=#net26}
 N 190 -760 190 -720 {lab=VSS}
 N 150 -790 170 -790 {lab=VSS}
 N 330 -990 350 -990 {lab=VSS}
-N 390 -990 410 -990 {lab=IBIAS}
-N 410 -990 430 -990 {lab=IBIAS}
-N 430 -1030 430 -990 {lab=IBIAS}
+N 390 -990 410 -990 {lab=VB4}
+N 410 -990 430 -990 {lab=VB4}
+N 430 -1030 430 -990 {lab=VB4}
 N 350 -860 350 -820 {lab=#net27}
 N 350 -760 350 -720 {lab=VSS}
 N 310 -790 330 -790 {lab=VSS}
@@ -269,15 +272,15 @@ N 350 -1090 430 -1090 {lab=VB1}
 N 350 -1200 350 -1160 {lab=#net28}
 N 350 -1400 350 -1360 {lab=VDD}
 N 310 -1330 330 -1330 {lab=VSS}
-N 190 -1300 190 -1030 {lab=IBIAS}
+N 190 -1300 190 -1030 {lab=VB4}
 N 490 -990 510 -990 {lab=VSS}
-N 550 -990 570 -990 {lab=IBIAS}
-N 570 -990 590 -990 {lab=IBIAS}
+N 550 -990 570 -990 {lab=VB4}
+N 570 -990 590 -990 {lab=VB4}
 N 510 -860 510 -820 {lab=#net29}
 N 490 -1230 510 -1230 {lab=VDD}
 N 490 -1130 510 -1130 {lab=VDD}
-N 590 -1030 590 -990 {lab=IBIAS}
-N 470 -1030 590 -1030 {lab=IBIAS}
+N 590 -1030 590 -990 {lab=VB4}
+N 470 -1030 590 -1030 {lab=VB4}
 N 510 -1100 510 -1020 {lab=VB2}
 N 510 -1100 510 -1090 {lab=VB2}
 N 550 -1130 590 -1130 {lab=VB2}
@@ -383,11 +386,18 @@ N 1310 -960 1310 -820 {lab=VSS}
 N 1310 -1090 1390 -1090 {lab=VB1T}
 N 1310 -1400 1310 -1300 {lab=VDD}
 N 1310 -820 1310 -720 {lab=VSS}
+N 1620 -1340 1680 -1340 {lab=VDD}
+N 1620 -1300 1680 -1300 {lab=VSS}
+N 1620 -1260 1680 -1260 {lab=IBIAS}
+N 1620 -1220 1680 -1220 {lab=INN}
+N 1620 -1180 1680 -1180 {lab=INP}
+N 1620 -1140 1680 -1140 {lab=OUTP}
+N 1620 -1100 1680 -1100 {lab=OUTN}
 C {sky130_fd_pr/nfet_g5v0d10v5.sym} 550 -30 0 0 {name=M3
-W=1
-L=0.5
+W=5
+L=4
 nf=1
-mult=1
+mult=4
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
 pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
 as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
@@ -398,10 +408,10 @@ model=nfet_g5v0d10v5
 spiceprefix=X
 }
 C {sky130_fd_pr/nfet_g5v0d10v5.sym} 790 -30 0 1 {name=M4
-W=1
-L=0.5
+W=5
+L=4
 nf=1
-mult=1
+mult=4
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
 pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
 as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
@@ -412,10 +422,10 @@ model=nfet_g5v0d10v5
 spiceprefix=X
 }
 C {sky130_fd_pr/pfet_g5v0d10v5.sym} 170 -30 0 0 {name=M1
-W=1
-L=0.5
+W=13.7
+L=2
 nf=1
-mult=1
+mult=4
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
 pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
 as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
@@ -426,10 +436,10 @@ model=pfet_g5v0d10v5
 spiceprefix=X
 }
 C {sky130_fd_pr/pfet_g5v0d10v5.sym} 410 -30 0 1 {name=M2
-W=1
-L=0.5
+W=13.7
+L=2
 nf=1
-mult=1
+mult=4
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
 pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
 as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
@@ -440,10 +450,10 @@ model=pfet_g5v0d10v5
 spiceprefix=X
 }
 C {sky130_fd_pr/pfet_g5v0d10v5.sym} 270 -170 0 0 {name=M27
-W=1
-L=0.5
+W=3.75
+L=4
 nf=1
-mult=1
+mult=6
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
 pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
 as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
@@ -454,10 +464,10 @@ model=pfet_g5v0d10v5
 spiceprefix=X
 }
 C {sky130_fd_pr/nfet_g5v0d10v5.sym} 690 110 0 1 {name=M28
-W=1
-L=0.5
+W=1.5
+L=4
 nf=1
-mult=1
+mult=6
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
 pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
 as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
@@ -474,10 +484,10 @@ C {lab_pin.sym} 840 -30 2 0 {name=p4 sig_type=std_logic lab=INP}
 C {lab_pin.sym} 290 -220 0 0 {name=p5 sig_type=std_logic lab=VDD}
 C {lab_pin.sym} 670 160 0 0 {name=p6 sig_type=std_logic lab=VSS}
 C {sky130_fd_pr/nfet_g5v0d10v5.sym} 1110 210 0 1 {name=M13
-W=1
-L=0.5
+W=2.1
+L=2
 nf=1
-mult=1
+mult=6
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
 pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
 as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
@@ -488,10 +498,10 @@ model=nfet_g5v0d10v5
 spiceprefix=X
 }
 C {sky130_fd_pr/nfet_g5v0d10v5.sym} 1110 410 0 1 {name=M15
-W=1
-L=0.5
+W=1.45
+L=4
 nf=1
-mult=1
+mult=9
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
 pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
 as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
@@ -502,10 +512,10 @@ model=nfet_g5v0d10v5
 spiceprefix=X
 }
 C {sky130_fd_pr/nfet_g5v0d10v5.sym} 1270 210 0 0 {name=M14
-W=1
-L=0.5
+W=2.1
+L=2
 nf=1
-mult=1
+mult=6
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
 pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
 as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
@@ -516,10 +526,10 @@ model=nfet_g5v0d10v5
 spiceprefix=X
 }
 C {sky130_fd_pr/nfet_g5v0d10v5.sym} 1270 410 0 0 {name=M16
-W=1
-L=0.5
+W=1.45
+L=4
 nf=1
-mult=1
+mult=9
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
 pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
 as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
@@ -532,10 +542,10 @@ spiceprefix=X
 C {lab_pin.sym} 1190 180 2 0 {name=p7 sig_type=std_logic lab=VB3}
 C {lab_pin.sym} 1190 380 2 0 {name=p8 sig_type=std_logic lab=VB4}
 C {sky130_fd_pr/pfet_g5v0d10v5.sym} 1110 -370 0 1 {name=M5
-W=1
-L=0.5
+W=3.85
+L=4
 nf=1
-mult=1
+mult=4
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
 pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
 as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
@@ -546,10 +556,10 @@ model=pfet_g5v0d10v5
 spiceprefix=X
 }
 C {sky130_fd_pr/pfet_g5v0d10v5.sym} 1270 -370 0 0 {name=M6
-W=1
-L=0.5
+W=3.85
+L=4
 nf=1
-mult=1
+mult=4
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
 pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
 as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
@@ -560,10 +570,10 @@ model=pfet_g5v0d10v5
 spiceprefix=X
 }
 C {sky130_fd_pr/pfet_g5v0d10v5.sym} 1110 -170 0 1 {name=M7
-W=1
-L=0.5
+W=7.6
+L=2
 nf=1
-mult=1
+mult=6
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
 pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
 as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
@@ -574,10 +584,10 @@ model=pfet_g5v0d10v5
 spiceprefix=X
 }
 C {sky130_fd_pr/pfet_g5v0d10v5.sym} 1270 -170 0 0 {name=M8
-W=1
-L=0.5
+W=7.6
+L=2
 nf=1
-mult=1
+mult=6
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
 pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
 as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
@@ -594,10 +604,10 @@ C {lab_pin.sym} 1090 580 2 0 {name=p12 sig_type=std_logic lab=VSS}
 C {lab_pin.sym} 1190 -200 2 0 {name=p13 sig_type=std_logic lab=VB2}
 C {lab_pin.sym} 1190 -400 2 0 {name=p14 sig_type=std_logic lab=VB1}
 C {sky130_fd_pr/pfet_g5v0d10v5.sym} 590 -370 0 1 {name=M21
-W=1
-L=0.5
+W=3.85
+L=4
 nf=1
-mult=1
+mult=5
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
 pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
 as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
@@ -608,10 +618,10 @@ model=pfet_g5v0d10v5
 spiceprefix=X
 }
 C {sky130_fd_pr/pfet_g5v0d10v5.sym} 750 -370 0 0 {name=M22
-W=1
-L=0.5
+W=3.85
+L=4
 nf=1
-mult=1
+mult=5
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
 pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
 as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
@@ -625,10 +635,10 @@ C {lab_pin.sym} 570 -540 2 0 {name=p15 sig_type=std_logic lab=VDD}
 C {lab_pin.sym} 770 -540 2 0 {name=p16 sig_type=std_logic lab=VDD}
 C {lab_pin.sym} 670 -400 2 0 {name=p17 sig_type=std_logic lab=VPJ}
 C {sky130_fd_pr/pfet_g5v0d10v5.sym} 970 -30 0 0 {name=M9
-W=1
-L=0.5
+W=6.05
+L=1
 nf=1
-mult=1
+mult=2
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
 pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
 as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
@@ -639,10 +649,10 @@ model=pfet_g5v0d10v5
 spiceprefix=X
 }
 C {sky130_fd_pr/nfet_g5v0d10v5.sym} 1210 -30 0 1 {name=M10
-W=1
-L=0.5
+W=2.15
+L=1
 nf=1
-mult=1
+mult=2
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
 pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
 as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
@@ -653,10 +663,10 @@ model=nfet_g5v0d10v5
 spiceprefix=X
 }
 C {sky130_fd_pr/pfet_g5v0d10v5.sym} 1170 70 0 0 {name=M11
-W=1
-L=0.5
+W=6.05
+L=1
 nf=1
-mult=1
+mult=2
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
 pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
 as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
@@ -667,10 +677,10 @@ model=pfet_g5v0d10v5
 spiceprefix=X
 }
 C {sky130_fd_pr/nfet_g5v0d10v5.sym} 1410 70 0 1 {name=M12
-W=1
-L=0.5
+W=2.15
+L=1
 nf=1
-mult=1
+mult=2
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
 pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
 as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
@@ -688,10 +698,10 @@ C {lab_pin.sym} 220 -170 0 0 {name=p22 sig_type=std_logic lab=VB1T}
 C {lab_pin.sym} 740 110 2 0 {name=p23 sig_type=std_logic lab=VB4T}
 C {sky130_fd_pr/cap_mim_m3_1.sym} 1540 -30 0 0 {name=CZ1 model=cap_mim_m3_1 W=10 L=10 MF=20 spiceprefix=X}
 C {sky130_fd_pr/pfet_g5v0d10v5.sym} 1700 -100 0 0 {name=M17
-W=1
-L=0.5
+W=5.4
+L=0.8
 nf=1
-mult=1
+mult=8
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
 pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
 as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
@@ -709,10 +719,10 @@ mult=1}
 C {lab_pin.sym} 1720 -150 0 0 {name=p24 sig_type=std_logic lab=VDD}
 C {lab_pin.sym} 1940 20 2 0 {name=p25 sig_type=std_logic lab=OUTP}
 C {sky130_fd_pr/nfet_g5v0d10v5.sym} 1700 140 0 0 {name=M18
-W=1
-L=0.5
+W=1.95
+L=0.8
 nf=1
-mult=1
+mult=8
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
 pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
 as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
@@ -724,10 +734,10 @@ spiceprefix=X
 }
 C {lab_pin.sym} 1720 190 0 0 {name=p26 sig_type=std_logic lab=VSS}
 C {sky130_fd_pr/pfet_g5v0d10v5.sym} 1700 340 0 0 {name=M19
-W=1
-L=0.5
+W=5.4
+L=0.8
 nf=1
-mult=1
+mult=8
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
 pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
 as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
@@ -739,10 +749,10 @@ spiceprefix=X
 }
 C {lab_pin.sym} 1720 290 0 0 {name=p27 sig_type=std_logic lab=VDD}
 C {sky130_fd_pr/nfet_g5v0d10v5.sym} 1700 580 0 0 {name=M20
-W=1
-L=0.5
+W=1.95
+L=0.8
 nf=1
-mult=1
+mult=8
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
 pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
 as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
@@ -755,10 +765,10 @@ spiceprefix=X
 C {lab_pin.sym} 1720 630 0 0 {name=p28 sig_type=std_logic lab=VSS}
 C {lab_pin.sym} 1940 460 2 0 {name=p29 sig_type=std_logic lab=OUTN}
 C {sky130_fd_pr/pfet_g5v0d10v5.sym} 210 800 0 1 {name=M44
-W=1
-L=0.5
+W=3.85
+L=4
 nf=1
-mult=1
+mult=2
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
 pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
 as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
@@ -771,10 +781,10 @@ spiceprefix=X
 C {lab_pin.sym} 190 630 2 0 {name=p30 sig_type=std_logic lab=VDD}
 C {lab_pin.sym} 290 770 1 0 {name=p31 sig_type=std_logic lab=VPJ}
 C {sky130_fd_pr/nfet_g5v0d10v5.sym} 210 940 0 1 {name=M43
-W=1
-L=0.5
+W=1.45
+L=4
 nf=1
-mult=1
+mult=2
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
 pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
 as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
@@ -894,8 +904,8 @@ C {lab_pin.sym} 170 940 0 0 {name=p80 sig_type=std_logic lab=VSS}
 C {lab_pin.sym} 170 800 0 0 {name=p81 sig_type=std_logic lab=VDD}
 C {lab_pin.sym} 170 -990 0 0 {name=p82 sig_type=std_logic lab=VSS}
 C {sky130_fd_pr/nfet_g5v0d10v5.sym} 210 -990 0 1 {name=M26
-W=1
-L=0.5
+W=1.45
+L=4
 nf=1
 mult=1
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
@@ -908,8 +918,8 @@ model=nfet_g5v0d10v5
 spiceprefix=X
 }
 C {sky130_fd_pr/nfet_g5v0d10v5.sym} 370 -990 0 1 {name=M29
-W=1
-L=0.5
+W=1.45
+L=4
 nf=1
 mult=1
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
@@ -937,8 +947,8 @@ spiceprefix=X
 mult=1}
 C {lab_pin.sym} 310 -790 0 0 {name=p87 sig_type=std_logic lab=VSS}
 C {sky130_fd_pr/pfet_g5v0d10v5.sym} 370 -1130 0 1 {name=M30
-W=1
-L=0.5
+W=3.85
+L=4
 nf=1
 mult=1
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
@@ -958,12 +968,11 @@ model=res_xhigh_po_0p35
 spiceprefix=X
 mult=1}
 C {lab_pin.sym} 310 -1330 0 0 {name=p90 sig_type=std_logic lab=VSS}
-C {lab_pin.sym} 190 -1300 2 0 {name=p91 sig_type=std_logic lab=IBIAS}
-C {lab_pin.sym} 590 -1030 2 0 {name=p92 sig_type=std_logic lab=VB4}
+C {lab_pin.sym} 190 -1300 2 0 {name=p91 sig_type=std_logic lab=VB4}
 C {lab_pin.sym} 430 -1090 2 0 {name=p93 sig_type=std_logic lab=VB1}
 C {sky130_fd_pr/nfet_g5v0d10v5.sym} 530 -990 0 1 {name=M31
-W=1
-L=0.5
+W=1.45
+L=4
 nf=1
 mult=1
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
@@ -977,8 +986,8 @@ spiceprefix=X
 }
 C {lab_pin.sym} 490 -990 0 0 {name=p94 sig_type=std_logic lab=VSS}
 C {sky130_fd_pr/pfet_g5v0d10v5.sym} 530 -1230 0 1 {name=M32
-W=1
-L=0.5
+W=0.8
+L=4
 nf=1
 mult=1
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
@@ -992,8 +1001,8 @@ spiceprefix=X
 }
 C {lab_pin.sym} 490 -1230 0 0 {name=p95 sig_type=std_logic lab=VDD}
 C {sky130_fd_pr/pfet_g5v0d10v5.sym} 530 -1130 0 1 {name=M33
-W=1
-L=0.5
+W=7.6
+L=2
 nf=1
 mult=1
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
@@ -1015,8 +1024,8 @@ spiceprefix=X
 mult=1}
 C {lab_pin.sym} 470 -790 0 0 {name=p99 sig_type=std_logic lab=VSS}
 C {sky130_fd_pr/pfet_g5v0d10v5.sym} 690 -1130 0 1 {name=M34
-W=1
-L=0.5
+W=3.85
+L=4
 nf=1
 mult=1
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
@@ -1044,8 +1053,8 @@ mult=1}
 C {lab_pin.sym} 630 -1330 0 0 {name=p103 sig_type=std_logic lab=VSS}
 C {lab_pin.sym} 750 -1090 2 0 {name=p104 sig_type=std_logic lab=VB1}
 C {sky130_fd_pr/nfet_g5v0d10v5.sym} 690 -990 0 1 {name=M35
-W=1
-L=0.5
+W=2.1
+L=2
 nf=1
 mult=1
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
@@ -1058,8 +1067,8 @@ model=nfet_g5v0d10v5
 spiceprefix=X
 }
 C {sky130_fd_pr/nfet_g5v0d10v5.sym} 690 -890 0 1 {name=M36
-W=1
-L=0.5
+W=0.6
+L=8
 nf=1
 mult=1
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
@@ -1081,8 +1090,8 @@ C {lab_pin.sym} 630 -790 0 0 {name=p106 sig_type=std_logic lab=VSS}
 C {lab_pin.sym} 670 -720 2 0 {name=p107 sig_type=std_logic lab=VSS}
 C {lab_pin.sym} 750 -1030 2 0 {name=p108 sig_type=std_logic lab=VB3}
 C {sky130_fd_pr/pfet_g5v0d10v5.sym} 850 -1240 0 1 {name=M37
-W=1
-L=0.5
+W=5.4
+L=0.8
 nf=1
 mult=1
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
@@ -1097,10 +1106,10 @@ spiceprefix=X
 C {lab_pin.sym} 810 -1240 0 0 {name=p109 sig_type=std_logic lab=VDD}
 C {lab_pin.sym} 830 -1400 2 0 {name=p111 sig_type=std_logic lab=VDD}
 C {sky130_fd_pr/pfet_g5v0d10v5.sym} 850 -1130 0 1 {name=M38
-W=1
-L=0.5
+W=6.05
+L=1
 nf=1
-mult=1
+mult=4
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
 pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
 as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
@@ -1114,10 +1123,10 @@ C {lab_pin.sym} 910 -1090 2 0 {name=p113 sig_type=std_logic lab=VB5}
 C {lab_pin.sym} 650 -990 0 0 {name=p110 sig_type=std_logic lab=VSS}
 C {lab_pin.sym} 650 -890 0 0 {name=p114 sig_type=std_logic lab=VSS}
 C {sky130_fd_pr/nfet_g5v0d10v5.sym} 850 -990 0 1 {name=M39
-W=1
-L=0.5
+W=1.5
+L=4
 nf=1
-mult=1
+mult=6
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
 pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
 as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
@@ -1133,10 +1142,10 @@ C {lab_pin.sym} 830 -720 2 0 {name=p116 sig_type=std_logic lab=VSS}
 C {lab_pin.sym} 970 -890 0 0 {name=p117 sig_type=std_logic lab=VSS}
 C {lab_pin.sym} 970 -990 0 0 {name=p118 sig_type=std_logic lab=VSS}
 C {sky130_fd_pr/pfet_g5v0d10v5.sym} 1010 -1130 0 1 {name=M42
-W=1
-L=0.5
+W=3.75
+L=4
 nf=1
-mult=1
+mult=6
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
 pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
 as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
@@ -1148,8 +1157,8 @@ spiceprefix=X
 }
 C {lab_pin.sym} 970 -1130 0 0 {name=p119 sig_type=std_logic lab=VDD}
 C {sky130_fd_pr/nfet_g5v0d10v5.sym} 1010 -890 0 1 {name=M40
-W=1
-L=0.5
+W=1.95
+L=0.8
 nf=1
 mult=1
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
@@ -1162,10 +1171,10 @@ model=nfet_g5v0d10v5
 spiceprefix=X
 }
 C {sky130_fd_pr/nfet_g5v0d10v5.sym} 1010 -990 0 1 {name=M41
-W=1
-L=0.5
+W=2.15
+L=1
 nf=1
-mult=1
+mult=4
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
 pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
 as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
@@ -1180,8 +1189,8 @@ C {lab_pin.sym} 1070 -1030 2 0 {name=p121 sig_type=std_logic lab=VB6}
 C {lab_pin.sym} 1070 -1090 2 0 {name=p122 sig_type=std_logic lab=VB1T}
 C {lab_pin.sym} 990 -1400 2 0 {name=p123 sig_type=std_logic lab=VDD}
 C {sky130_fd_pr/pfet_g5v0d10v5.sym} 1170 -1130 0 1 {name=M45
-W=1
-L=0.5
+W=3.85
+L=4
 nf=1
 mult=1
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
@@ -1203,8 +1212,8 @@ mult=1}
 C {lab_pin.sym} 1110 -1330 0 0 {name=p126 sig_type=std_logic lab=VSS}
 C {lab_pin.sym} 1130 -990 0 0 {name=p127 sig_type=std_logic lab=VSS}
 C {sky130_fd_pr/nfet_g5v0d10v5.sym} 1170 -990 0 1 {name=M46
-W=1
-L=0.5
+W=1.5
+L=4
 nf=1
 mult=1
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
@@ -1220,8 +1229,8 @@ C {lab_pin.sym} 1230 -1030 2 0 {name=p128 sig_type=std_logic lab=VB4T}
 C {lab_pin.sym} 1230 -1090 2 0 {name=p129 sig_type=std_logic lab=VB1}
 C {lab_pin.sym} 1150 -720 2 0 {name=p130 sig_type=std_logic lab=VSS}
 C {sky130_fd_pr/pfet_g5v0d10v5.sym} 1330 -1130 0 1 {name=M48
-W=1
-L=0.5
+W=3.75
+L=4
 nf=1
 mult=1
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
@@ -1236,8 +1245,8 @@ spiceprefix=X
 C {lab_pin.sym} 1290 -1130 0 0 {name=p131 sig_type=std_logic lab=VDD}
 C {lab_pin.sym} 1290 -990 0 0 {name=p132 sig_type=std_logic lab=VSS}
 C {sky130_fd_pr/nfet_g5v0d10v5.sym} 1330 -990 0 1 {name=M47
-W=1
-L=0.5
+W=1.5
+L=4
 nf=1
 mult=1
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
@@ -1253,3 +1262,17 @@ C {lab_pin.sym} 1390 -1030 2 0 {name=p133 sig_type=std_logic lab=VB4T}
 C {lab_pin.sym} 1390 -1090 2 0 {name=p134 sig_type=std_logic lab=VB1T}
 C {lab_pin.sym} 1310 -720 2 0 {name=p135 sig_type=std_logic lab=VSS}
 C {lab_pin.sym} 1310 -1400 2 0 {name=p136 sig_type=std_logic lab=VDD}
+C {iopin.sym} 1620 -1340 2 0 {name=p137 lab=VDD}
+C {iopin.sym} 1620 -1300 2 0 {name=p138 lab=VSS}
+C {iopin.sym} 1620 -1260 2 0 {name=p139 lab=IBIAS}
+C {iopin.sym} 1620 -1220 2 0 {name=p140 lab=INN}
+C {iopin.sym} 1620 -1180 2 0 {name=p141 lab=INP}
+C {iopin.sym} 1620 -1140 2 0 {name=p142 lab=OUTP}
+C {iopin.sym} 1620 -1100 2 0 {name=p143 lab=OUTN}
+C {lab_pin.sym} 1680 -1340 2 0 {name=p144 sig_type=std_logic lab=VDD}
+C {lab_pin.sym} 1680 -1300 2 0 {name=p145 sig_type=std_logic lab=VSS}
+C {lab_pin.sym} 1680 -1260 2 0 {name=p146 sig_type=std_logic lab=VB4}
+C {lab_pin.sym} 1680 -1220 2 0 {name=p147 sig_type=std_logic lab=INN}
+C {lab_pin.sym} 1680 -1180 2 0 {name=p148 sig_type=std_logic lab=INP}
+C {lab_pin.sym} 1680 -1140 2 0 {name=p149 sig_type=std_logic lab=OUTP}
+C {lab_pin.sym} 1680 -1100 2 0 {name=p150 sig_type=std_logic lab=OUTN}
