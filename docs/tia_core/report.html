@@ -284,7 +284,7 @@ scripts/characterize.py all                        # all cells
 </ul></section><section><h1>tia_core: CACE results</h1>
 <p><code>scripts/characterize.py</code> writes this file. Do not edit it.</p>
 <ul>
-<li>Limits met: <strong>10 of 15</strong></li>
+<li>Limits met: <strong>10 of 13</strong></li>
 <li>PDK: sky130B, ngspice, PDK combined models</li>
 <li>Layout and post-layout results: TBA</li>
 </ul>
@@ -651,22 +651,22 @@ scripts/characterize.py all                        # all cells
 <td>Tempco per °C</td>
 <td>ppm</td>
 <td>–</td>
-<td>0.4858</td>
-<td>3.885e+04</td>
-<td>59</td>
+<td>-425.6</td>
+<td>303.1</td>
+<td>180</td>
 <td>pvt</td>
-<td><strong>ERROR</strong> (1 without result)</td>
+<td>info</td>
 </tr>
 <tr>
 <td><code>gain_tc</code></td>
 <td>Mean transimpedance per side</td>
 <td>kΩ</td>
 <td>–</td>
-<td>28.03</td>
-<td>1864</td>
-<td>59</td>
+<td>27.6</td>
+<td>1008</td>
+<td>180</td>
 <td>pvt</td>
-<td><strong>ERROR</strong> (1 without result)</td>
+<td>info</td>
 </tr>
 <tr>
 <td><code>icmr</code></td>
@@ -1080,18 +1080,18 @@ scripts/characterize.py all                        # all cells
 <tr>
 <td>Tempco per °C</td>
 <td>ppm</td>
-<td>18.06 to 258.4</td>
-<td>4.328 to 3.830e+04</td>
-<td>0.7182 to 3.885e+04</td>
-<td>0.4858 to 579.5</td>
+<td>-425.6 to 303.1</td>
+<td>-138.3 to 86.28</td>
+<td>-41.16 to 26.62</td>
+<td>-13.27 to 10.77</td>
 </tr>
 <tr>
 <td>Mean transimpedance per side</td>
 <td>kΩ</td>
-<td>28.03 to 33.18</td>
-<td>102.9 to 522.1</td>
-<td>352.7 to 1864</td>
-<td>992.7 to 1007</td>
+<td>27.6 to 33.76</td>
+<td>102.5 to 108.7</td>
+<td>352.2 to 358.5</td>
+<td>1001 to 1008</td>
 </tr>
 </tbody>
 </table>
@@ -1232,7 +1232,7 @@ scripts/characterize.py all                        # all cells
 <li><code>cmfb_tran</code>: Power-up with the real switched-capacitor CMFB and non-overlapping 25 kHz clocks. Run <code>RUN_2026-12-27_08-05-52</code>, schematic.</li>
 <li><code>tran_small</code>: Information: 100 mV differential step. Run <code>RUN_2026-12-27_08-05-52</code>, schematic.</li>
 <li><code>tran_large</code>: Information: 2.4 V differential step. Run <code>RUN_2026-12-27_08-05-52</code>, schematic.</li>
-<li><code>gain_tc</code>: Information: box method. Run <code>RUN_2026-12-27_10-14-43</code>, schematic.</li>
+<li><code>gain_tc</code>: Information: slope over 10 °C around each temperature. Run <code>RUN_2026-12-27_10-29-46</code>, schematic.</li>
 <li><code>icmr</code>: Range of VCM that the output follows within 20 mV; MARGIN is the distance from VDD/2. Run <code>RUN_2026-12-27_08-05-52</code>, schematic.</li>
 <li><code>mc_cmrr</code>: Information: VCM to differential output; zero mismatch gives an infinite result. Run <code>RUN_2026-12-27_09-31-00</code>, schematic.</li>
 <li><code>mc_psrr</code>: Information: VDD to differential output; zero mismatch gives an infinite result. Run <code>RUN_2026-12-27_09-31-00</code>, schematic.</li>

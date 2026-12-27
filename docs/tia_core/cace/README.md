@@ -2,7 +2,7 @@
 
 `scripts/characterize.py` writes this file. Do not edit it.
 
-- Limits met: **10 of 15**
+- Limits met: **10 of 13**
 - PDK: sky130B, ngspice, PDK combined models
 - Layout and post-layout results: TBA
 
@@ -43,8 +43,8 @@
 | `tran_large` | Negative slew rate | V/s | – | 3.241e+05 | 1.446e+06 | 180 | pvt | info |
 | `tran_large` | Rise time 10-90 % | ns | – | 1369 | 1.053e+04 | 180 | pvt | info |
 | `tran_large` | Fall time 90-10 % | ns | – | 1369 | 1.053e+04 | 180 | pvt | info |
-| `gain_tc` | Tempco per °C | ppm | – | 0.4858 | 3.885e+04 | 59 | pvt | **ERROR** (1 without result) |
-| `gain_tc` | Mean transimpedance per side | kΩ | – | 28.03 | 1864 | 59 | pvt | **ERROR** (1 without result) |
+| `gain_tc` | Tempco per °C | ppm | – | -425.6 | 303.1 | 180 | pvt | info |
+| `gain_tc` | Mean transimpedance per side | kΩ | – | 27.6 | 1008 | 180 | pvt | info |
 | `icmr` | Lower limit | V | – | 1.191 | 1.515 | 45 | pvt | info |
 | `icmr` | Upper limit | V | – | 1.569 | 2.517 | 45 | pvt | info |
 | `icmr` | Margin around VDD/2 | mV | ≥ 0 | 68.55 | 482.8 | 45 | pvt | pass |
@@ -105,8 +105,8 @@ Each cell gives the minimum and the maximum over the conditions.
 | Negative slew rate | V/s | 1.410e+06 to 1.446e+06 | 7.495e+05 to 8.046e+05 | 3.703e+05 to 3.859e+05 | 3.241e+05 to 3.446e+05 |
 | Rise time 10-90 % | ns | 1369 to 1399 | 4620 to 4857 | 1.012e+04 to 1.053e+04 | 7808 to 8299 |
 | Fall time 90-10 % | ns | 1369 to 1399 | 4620 to 4857 | 1.012e+04 to 1.053e+04 | 7808 to 8299 |
-| Tempco per °C | ppm | 18.06 to 258.4 | 4.328 to 3.830e+04 | 0.7182 to 3.885e+04 | 0.4858 to 579.5 |
-| Mean transimpedance per side | kΩ | 28.03 to 33.18 | 102.9 to 522.1 | 352.7 to 1864 | 992.7 to 1007 |
+| Tempco per °C | ppm | -425.6 to 303.1 | -138.3 to 86.28 | -41.16 to 26.62 | -13.27 to 10.77 |
+| Mean transimpedance per side | kΩ | 27.6 to 33.76 | 102.5 to 108.7 | 352.2 to 358.5 | 1001 to 1008 |
 
 | Value | Unit | rfsel=0 cfsel=0 | rfsel=1 cfsel=0 | rfsel=2 cfsel=0 | rfsel=3 cfsel=0 | rfsel=0 cfsel=1 | rfsel=1 cfsel=1 | rfsel=2 cfsel=1 | rfsel=3 cfsel=1 | rfsel=0 cfsel=2 | rfsel=1 cfsel=2 | rfsel=2 cfsel=2 | rfsel=3 cfsel=2 | rfsel=0 cfsel=3 | rfsel=1 cfsel=3 | rfsel=2 cfsel=3 | rfsel=3 cfsel=3 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -136,7 +136,7 @@ Each cell gives the minimum and the maximum over the conditions.
 - `cmfb_tran`: Power-up with the real switched-capacitor CMFB and non-overlapping 25 kHz clocks. Run `RUN_2026-12-27_08-05-52`, schematic.
 - `tran_small`: Information: 100 mV differential step. Run `RUN_2026-12-27_08-05-52`, schematic.
 - `tran_large`: Information: 2.4 V differential step. Run `RUN_2026-12-27_08-05-52`, schematic.
-- `gain_tc`: Information: box method. Run `RUN_2026-12-27_10-14-43`, schematic.
+- `gain_tc`: Information: slope over 10 °C around each temperature. Run `RUN_2026-12-27_10-29-46`, schematic.
 - `icmr`: Range of VCM that the output follows within 20 mV; MARGIN is the distance from VDD/2. Run `RUN_2026-12-27_08-05-52`, schematic.
 - `mc_cmrr`: Information: VCM to differential output; zero mismatch gives an infinite result. Run `RUN_2026-12-27_09-31-00`, schematic.
 - `mc_psrr`: Information: VDD to differential output; zero mismatch gives an infinite result. Run `RUN_2026-12-27_09-31-00`, schematic.
