@@ -259,6 +259,8 @@ def collect(ds, run, profile, source):
             with open(c) as f:
                 cond = {k: v for k, v in yaml.safe_load(f).items() if k in p.get("conditions", {})}
             points.append((cond, vals))
+        nominal = {k: str(v.get("typical", v.get("enumerate", [None])[0])) for k, v in p.get("conditions", {}).items()
+                   if k not in CODES and {"minimum", "maximum", "enumerate"} & set(v)}
         rows = {}
         for i, var in enumerate(variables):
             if var in (None, "null"):
@@ -273,11 +275,13 @@ def collect(ds, run, profile, source):
                 a, b = min(got, key=lambda g: g[0]), max(got, key=lambda g: g[0])
                 r.update(min=a[0], max=b[0], at_min=a[1], at_max=b[1], mean=statistics.fmean(x), sigma=statistics.stdev(x) if len(x) > 1 else 0.0)
                 r["fails"] = sum((lo is not None and v < lo) or (hi is not None and v > hi) for v in x)
-                r["by_code"] = {}
+                r["by_code"], r["typ"] = {}, {}
                 for v, c in got:
                     if "iterations" not in c:
                         key = " ".join(f"{k}={c[k]}" for k in CODES if k in c)
                         r["by_code"].setdefault(key, []).append(v)
+                        if all(str(c.get(k)) == x for k, x in nominal.items()):
+                            r["typ"][key] = v
             r["status"] = "ERROR" if bad or not got else "info" if lo is None and hi is None else "FAIL" if r["fails"] else "pass"
             rows[var] = r
         out[name] = dict(display=p["display"], description=p["description"], profile=profile, source=source, run=os.path.basename(run),
@@ -290,11 +294,40 @@ def fmt(v):
     return "–" if v is None else f"{v:.4g}" if abs(v) < 1e4 else f"{v:.3e}"
 
 
+def typical(r, mc):
+    """Mean of a mismatch run, or the value at the typical condition. More than one code gives a range."""
+    if mc:
+        return fmt(r.get("mean"))
+    x = sorted({fmt(v): v for v in r.get("typ", {}).values()}.items(), key=lambda i: i[1])
+    return "–" if not x else x[0][0] if len(x) == 1 else f"{x[0][0]} to {x[-1][0]}"
+
+
 def where(c):
     return ", ".join(f"{k} {v}" for k, v in c.items() if k != "iterations") or "–"
 
 
 # ---------------------------------------------------------------- documents
+def typical_table(attr, res, rows):
+    """All values at the typical condition, one column for each code."""
+    rows = [x for x in rows if x[2].get("typ")]
+    if not rows:
+        return []
+    ds = load(attr["datasheet"])
+    codes = list(dict.fromkeys(k for _, _, r in rows for k in r["typ"] if k and " " not in k))
+    note = [ds["default_conditions"][c]["description"] for c in dict.fromkeys(k.split("=")[0] for k in codes) if c in ds.get("default_conditions", {})]
+    m = ["## Typical values", "", "Condition: corner tt, 27 °C, VDD = 3.3 V, schematic. Use these values to compare the cell with other designs.", ""]
+    m += [f"`{codes[0].split('=')[0]}`: {n}." for n in note] + [""] * bool(note)
+    head = codes or ["Typ"]
+    m += ["| Test | Value | Unit | " + " | ".join(head) + " |", "| --- | --- | --- |" + " --- |" * len(head)]
+    for p, _, r in rows:
+        t = r["typ"]
+        if any(" " in k for k in t):
+            continue
+        cells = [fmt(t.get(k)) for k in codes] if "" not in t else [fmt(t[""])] * len(head)
+        m.append(f"| `{p}` | {r['display']} | {r['unit']} | " + " | ".join(cells) + " |")
+    return m + [""]
+
+
 def documents(cell, attr, res):
     doc = f"{ROOT}/{attr['docs']}/cace"
     shutil.rmtree(f"{doc}/img", ignore_errors=True)
@@ -304,12 +337,15 @@ def documents(cell, attr, res):
     ok = sum(r["status"] == "pass" for r in judged)
     m = [f"# {cell}: CACE results", "", "`scripts/characterize.py` writes this file. Do not edit it.", "",
          f"- Limits met: **{ok} of {len(judged)}**", f"- PDK: {PDK}, ngspice, PDK combined models", "- Layout and post-layout results: TBA", "",
-         "`info` shows that the proposal has no limit for the value.", "", "## Results", "",
-         "| Test | Value | Unit | Limit | Min | Max | Points | Profile | Status |", "| --- | --- | --- | --- | --- | --- | --- | --- | --- |"]
+         "`info` shows that the proposal has no limit for the value.", ""]
+    m += typical_table(attr, res, rows)
+    m += ["## Results", "", "Typ is the value at the typical condition. If the test uses more than one code, Typ is the range of the codes.",
+         "For a mismatch test (`mc`), Typ is the mean of the runs.", "",
+         "| Test | Value | Unit | Limit | Min | Typ | Max | Points | Profile | Status |", "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |"]
     for p, v, r in rows:
         lim = " to ".join(x for x in (f"≥ {fmt(r['lo'])}" if r["lo"] is not None else "", f"≤ {fmt(r['hi'])}" if r["hi"] is not None else "") if x) or "–"
         st = {"FAIL": f"**FAIL** ({r.get('fails')} of {r['n']})", "ERROR": f"**ERROR** ({r['errors']} without result)"}.get(r["status"], r["status"])
-        m.append(f"| `{p}` | {r['display']} | {r['unit']} | {lim} | {fmt(r.get('min'))} | {fmt(r.get('max'))} | {r['n']} | {res[p]['profile']} | {st} |")
+        m.append(f"| `{p}` | {r['display']} | {r['unit']} | {lim} | {fmt(r.get('min'))} | {typical(r, res[p]['mc'])} | {fmt(r.get('max'))} | {r['n']} | {res[p]['profile']} | {st} |")
     limited = [(p, v, r) for p, v, r in rows if r["status"] in ("pass", "FAIL") and r["n"] > 1]
     if limited:
         m += ["", "## Worst case of each limit", "", "| Value | Worst | Unit | Condition |", "| --- | --- | --- | --- |"]

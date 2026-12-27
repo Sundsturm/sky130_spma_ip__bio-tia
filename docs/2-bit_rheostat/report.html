@@ -6,7 +6,54 @@
 <li>Layout and post-layout results: TBA</li>
 </ul>
 <p><code>info</code> shows that the proposal has no limit for the value.</p>
+<h2>Typical values</h2>
+<p>Condition: corner tt, 27 °C, VDD = 3.3 V, schematic. Use these values to compare the cell with other designs.</p>
+<p><code>code</code>: 0..3 = 25k, 100k, 350k, 1M.</p>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Value</th>
+<th>Unit</th>
+<th>code=0</th>
+<th>code=1</th>
+<th>code=2</th>
+<th>code=3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>resistance</code></td>
+<td>Resistance</td>
+<td>kΩ</td>
+<td>28.79</td>
+<td>103.6</td>
+<td>353.3</td>
+<td>1003</td>
+</tr>
+<tr>
+<td><code>resistance</code></td>
+<td>Error from the nominal value</td>
+<td>%</td>
+<td>15.17</td>
+<td>3.574</td>
+<td>0.939</td>
+<td>0.26</td>
+</tr>
+<tr>
+<td><code>resistance</code></td>
+<td>Change over the output swing</td>
+<td>%</td>
+<td>12.86</td>
+<td>3.776</td>
+<td>1.146</td>
+<td>0.4214</td>
+</tr>
+</tbody>
+</table>
 <h2>Results</h2>
+<p>Typ is the value at the typical condition. If the test uses more than one code, Typ is the range of the codes.
+For a mismatch test (<code>mc</code>), Typ is the mean of the runs.</p>
 <table>
 <thead>
 <tr>
@@ -15,6 +62,7 @@
 <th>Unit</th>
 <th>Limit</th>
 <th>Min</th>
+<th>Typ</th>
 <th>Max</th>
 <th>Points</th>
 <th>Profile</th>
@@ -28,6 +76,7 @@
 <td>kΩ</td>
 <td>–</td>
 <td>27.67</td>
+<td>28.79 to 1003</td>
 <td>1004</td>
 <td>180</td>
 <td>pvt</td>
@@ -39,6 +88,7 @@
 <td>%</td>
 <td>–</td>
 <td>0.1452</td>
+<td>0.26 to 15.17</td>
 <td>20.82</td>
 <td>180</td>
 <td>pvt</td>
@@ -50,6 +100,7 @@
 <td>%</td>
 <td>–</td>
 <td>0.2147</td>
+<td>0.4214 to 12.86</td>
 <td>28.51</td>
 <td>180</td>
 <td>pvt</td>

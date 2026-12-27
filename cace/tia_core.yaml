@@ -157,7 +157,7 @@ parameters:
     description: "Input current noise 0.5-20 Hz, no chopper; SNR and DR at 2.8 Vpp"
     spec:
       IRN:
-        display: "Input-referred current noise"
+        display: "Input-referred current noise, rms, 0.5-20 Hz"
         unit: "pA"
         minimum: {value: any}
         typical: {value: any}
@@ -240,7 +240,7 @@ parameters:
     description: "Differential swing at 1 dB gain compression"
     spec:
       SWING:
-        display: "Differential output swing"
+        display: "Differential output swing, peak-to-peak"
         unit: "V"
         minimum: {value: 2.4}
         typical: {value: any}
@@ -270,7 +270,7 @@ parameters:
         typical: {value: any}
         maximum: {value: 2}
       VPP:
-        display: "Output amplitude"
+        display: "Differential output amplitude, peak-to-peak"
         unit: "V"
         minimum: {value: any}
         typical: {value: any}

@@ -8,12 +8,26 @@
 
 `info` shows that the proposal has no limit for the value.
 
+## Typical values
+
+Condition: corner tt, 27 °C, VDD = 3.3 V, schematic. Use these values to compare the cell with other designs.
+
+`code`: 0..3 = 5p, 15p, 25p, 35p.
+
+| Test | Value | Unit | code=0 | code=1 | code=2 | code=3 |
+| --- | --- | --- | --- | --- | --- | --- |
+| `capacitance` | Capacitance | pF | 5 | 15 | 25 | 35 |
+| `capacitance` | Error from the nominal value | % | 5.171e-10 | -5.948e-06 | -2.638e-05 | -2.139e-05 |
+
 ## Results
 
-| Test | Value | Unit | Limit | Min | Max | Points | Profile | Status |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `capacitance` | Capacitance | pF | – | 5 | 35 | 180 | pvt | info |
-| `capacitance` | Error from the nominal value | % | – | -0.0001019 | 4.111e-09 | 180 | pvt | info |
+Typ is the value at the typical condition. If the test uses more than one code, Typ is the range of the codes.
+For a mismatch test (`mc`), Typ is the mean of the runs.
+
+| Test | Value | Unit | Limit | Min | Typ | Max | Points | Profile | Status |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `capacitance` | Capacitance | pF | – | 5 | 5 to 35 | 35 | 180 | pvt | info |
+| `capacitance` | Error from the nominal value | % | – | -0.0001019 | -2.638e-05 to 5.171e-10 | 4.111e-09 | 180 | pvt | info |
 
 ## Results for each code
 

@@ -289,7 +289,342 @@ scripts/characterize.py all                        # all cells
 <li>Layout and post-layout results: TBA</li>
 </ul>
 <p><code>info</code> shows that the proposal has no limit for the value.</p>
+<h2>Typical values</h2>
+<p>Condition: corner tt, 27 °C, VDD = 3.3 V, schematic. Use these values to compare the cell with other designs.</p>
+<p><code>rfsel</code>: RF code: 0..3 = 25k, 100k, 350k, 1M.</p>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Value</th>
+<th>Unit</th>
+<th>rfsel=0</th>
+<th>rfsel=1</th>
+<th>rfsel=2</th>
+<th>rfsel=3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>loop_gain</code></td>
+<td>Open-loop DC gain</td>
+<td>dB</td>
+<td>122.2</td>
+<td>122.2</td>
+<td>122.2</td>
+<td>122.2</td>
+</tr>
+<tr>
+<td><code>loop_gain</code></td>
+<td>Loop unity-gain frequency</td>
+<td>kHz</td>
+<td>369.4</td>
+<td>265.8</td>
+<td>167.4</td>
+<td>64.92</td>
+</tr>
+<tr>
+<td><code>loop_gain</code></td>
+<td>Phase margin</td>
+<td>°</td>
+<td>58.72</td>
+<td>68.74</td>
+<td>76.77</td>
+<td>64.17</td>
+</tr>
+<tr>
+<td><code>transimp</code></td>
+<td>Transimpedance per side</td>
+<td>kΩ</td>
+<td>29.48</td>
+<td>104.4</td>
+<td>354.1</td>
+<td>1003</td>
+</tr>
+<tr>
+<td><code>transimp</code></td>
+<td>-3 dB bandwidth</td>
+<td>kHz</td>
+<td>184.1</td>
+<td>67.28</td>
+<td>33.01</td>
+<td>42.48</td>
+</tr>
+<tr>
+<td><code>transimp</code></td>
+<td>Equivalent noise bandwidth</td>
+<td>kHz</td>
+<td>239.4</td>
+<td>94.95</td>
+<td>46.71</td>
+<td>49.35</td>
+</tr>
+<tr>
+<td><code>transimp</code></td>
+<td>Attenuation at 25 kHz</td>
+<td>dB</td>
+<td>0.07542</td>
+<td>0.5549</td>
+<td>1.959</td>
+<td>1.032</td>
+</tr>
+<tr>
+<td><code>noise</code></td>
+<td>Input-referred current noise, rms, 0.5-20 Hz</td>
+<td>pA</td>
+<td>56.82</td>
+<td>16.08</td>
+<td>4.774</td>
+<td>1.715</td>
+</tr>
+<tr>
+<td><code>noise</code></td>
+<td>Signal-to-noise ratio</td>
+<td>dB</td>
+<td>109.4</td>
+<td>109.4</td>
+<td>109.3</td>
+<td>109.2</td>
+</tr>
+<tr>
+<td><code>noise</code></td>
+<td>Dynamic range</td>
+<td>dB</td>
+<td>112.4</td>
+<td>112.4</td>
+<td>112.3</td>
+<td>112.2</td>
+</tr>
+<tr>
+<td><code>dc_op</code></td>
+<td>Raw offset without mismatch</td>
+<td>mV</td>
+<td>1.843e-11</td>
+<td>1.843e-11</td>
+<td>1.843e-11</td>
+<td>1.843e-11</td>
+</tr>
+<tr>
+<td><code>dc_op</code></td>
+<td>Supply current</td>
+<td>uA</td>
+<td>148.7</td>
+<td>148.7</td>
+<td>148.7</td>
+<td>148.7</td>
+</tr>
+<tr>
+<td><code>dc_op</code></td>
+<td>Static power of the core</td>
+<td>uW</td>
+<td>490.6</td>
+<td>490.6</td>
+<td>490.6</td>
+<td>490.6</td>
+</tr>
+<tr>
+<td><code>dc_op</code></td>
+<td>Output common-mode error</td>
+<td>mV</td>
+<td>-7.371</td>
+<td>-7.371</td>
+<td>-7.371</td>
+<td>-7.371</td>
+</tr>
+<tr>
+<td><code>dc_op</code></td>
+<td>Voltage at the bias pin</td>
+<td>V</td>
+<td>1.421</td>
+<td>1.421</td>
+<td>1.421</td>
+<td>1.421</td>
+</tr>
+<tr>
+<td><code>swing</code></td>
+<td>Differential output swing, peak-to-peak</td>
+<td>V</td>
+<td>5.061</td>
+<td>6.556</td>
+<td>6.572</td>
+<td>6.572</td>
+</tr>
+<tr>
+<td><code>thd</code></td>
+<td>Total harmonic distortion</td>
+<td>%</td>
+<td>1.066</td>
+<td>0.2853</td>
+<td>0.08283</td>
+<td>0.02912</td>
+</tr>
+<tr>
+<td><code>thd</code></td>
+<td>Differential output amplitude, peak-to-peak</td>
+<td>V</td>
+<td>3.217</td>
+<td>2.904</td>
+<td>2.828</td>
+<td>2.808</td>
+</tr>
+<tr>
+<td><code>cmfb_tran</code></td>
+<td>Output common-mode error after 3 ms</td>
+<td>mV</td>
+<td>-7.396</td>
+<td>-7.396</td>
+<td>-7.396</td>
+<td>-7.396</td>
+</tr>
+<tr>
+<td><code>cmfb_tran</code></td>
+<td>Common-mode ripple</td>
+<td>mV</td>
+<td>1.052</td>
+<td>1.052</td>
+<td>1.052</td>
+<td>1.052</td>
+</tr>
+<tr>
+<td><code>cmfb_tran</code></td>
+<td>Start-up time to 20 mV</td>
+<td>us</td>
+<td>1041</td>
+<td>1041</td>
+<td>1041</td>
+<td>1041</td>
+</tr>
+<tr>
+<td><code>cmfb_tran</code></td>
+<td>Supply current</td>
+<td>uA</td>
+<td>148.7</td>
+<td>148.7</td>
+<td>148.7</td>
+<td>148.7</td>
+</tr>
+<tr>
+<td><code>tran_small</code></td>
+<td>Delay</td>
+<td>ns</td>
+<td>898.4</td>
+<td>2004</td>
+<td>3984</td>
+<td>4550</td>
+</tr>
+<tr>
+<td><code>tran_small</code></td>
+<td>Rise time 10-90 %</td>
+<td>ns</td>
+<td>1894</td>
+<td>5186</td>
+<td>1.057e+04</td>
+<td>8053</td>
+</tr>
+<tr>
+<td><code>tran_small</code></td>
+<td>Overshoot</td>
+<td>%</td>
+<td>8.301e-10</td>
+<td>4.204e-09</td>
+<td>5.842e-09</td>
+<td>0.2761</td>
+</tr>
+<tr>
+<td><code>tran_small</code></td>
+<td>Settling time 1 %</td>
+<td>ns</td>
+<td>4103</td>
+<td>1.112e+04</td>
+<td>2.255e+04</td>
+<td>1.404e+04</td>
+</tr>
+<tr>
+<td><code>tran_large</code></td>
+<td>Positive slew rate</td>
+<td>V/s</td>
+<td>1.429e+06</td>
+<td>7.747e+05</td>
+<td>3.772e+05</td>
+<td>3.331e+05</td>
+</tr>
+<tr>
+<td><code>tran_large</code></td>
+<td>Negative slew rate</td>
+<td>V/s</td>
+<td>1.429e+06</td>
+<td>7.747e+05</td>
+<td>3.772e+05</td>
+<td>3.331e+05</td>
+</tr>
+<tr>
+<td><code>tran_large</code></td>
+<td>Rise time 10-90 %</td>
+<td>ns</td>
+<td>1383</td>
+<td>4723</td>
+<td>1.031e+04</td>
+<td>7982</td>
+</tr>
+<tr>
+<td><code>tran_large</code></td>
+<td>Fall time 90-10 %</td>
+<td>ns</td>
+<td>1383</td>
+<td>4723</td>
+<td>1.031e+04</td>
+<td>7982</td>
+</tr>
+<tr>
+<td><code>gain_tc</code></td>
+<td>Tempco per °C</td>
+<td>ppm</td>
+<td>201.1</td>
+<td>55.91</td>
+<td>15.97</td>
+<td>5.098</td>
+</tr>
+<tr>
+<td><code>gain_tc</code></td>
+<td>Mean transimpedance per side</td>
+<td>kΩ</td>
+<td>29.48</td>
+<td>104.4</td>
+<td>354.1</td>
+<td>1003</td>
+</tr>
+<tr>
+<td><code>icmr</code></td>
+<td>Lower limit</td>
+<td>V</td>
+<td>1.319</td>
+<td>1.319</td>
+<td>1.319</td>
+<td>1.319</td>
+</tr>
+<tr>
+<td><code>icmr</code></td>
+<td>Upper limit</td>
+<td>V</td>
+<td>2.047</td>
+<td>2.047</td>
+<td>2.047</td>
+<td>2.047</td>
+</tr>
+<tr>
+<td><code>icmr</code></td>
+<td>Margin around VDD/2</td>
+<td>mV</td>
+<td>331.2</td>
+<td>331.2</td>
+<td>331.2</td>
+<td>331.2</td>
+</tr>
+</tbody>
+</table>
 <h2>Results</h2>
+<p>Typ is the value at the typical condition. If the test uses more than one code, Typ is the range of the codes.
+For a mismatch test (<code>mc</code>), Typ is the mean of the runs.</p>
 <table>
 <thead>
 <tr>
@@ -298,6 +633,7 @@ scripts/characterize.py all                        # all cells
 <th>Unit</th>
 <th>Limit</th>
 <th>Min</th>
+<th>Typ</th>
 <th>Max</th>
 <th>Points</th>
 <th>Profile</th>
@@ -311,6 +647,7 @@ scripts/characterize.py all                        # all cells
 <td>dB</td>
 <td>≥ 75</td>
 <td>103.4</td>
+<td>122.2</td>
 <td>129.8</td>
 <td>180</td>
 <td>pvt</td>
@@ -322,6 +659,7 @@ scripts/characterize.py all                        # all cells
 <td>kHz</td>
 <td>–</td>
 <td>57.64</td>
+<td>64.92 to 369.4</td>
 <td>438.6</td>
 <td>180</td>
 <td>pvt</td>
@@ -333,6 +671,7 @@ scripts/characterize.py all                        # all cells
 <td>°</td>
 <td>≥ 50</td>
 <td>54.97</td>
+<td>58.72 to 76.77</td>
 <td>78.98</td>
 <td>180</td>
 <td>pvt</td>
@@ -344,6 +683,7 @@ scripts/characterize.py all                        # all cells
 <td>°</td>
 <td>–</td>
 <td>17.86</td>
+<td>17.86 to 82.67</td>
 <td>82.67</td>
 <td>16</td>
 <td>pvt</td>
@@ -355,6 +695,7 @@ scripts/characterize.py all                        # all cells
 <td>kΩ</td>
 <td>–</td>
 <td>27.6</td>
+<td>29.48 to 1003</td>
 <td>1008</td>
 <td>180</td>
 <td>pvt</td>
@@ -366,6 +707,7 @@ scripts/characterize.py all                        # all cells
 <td>kHz</td>
 <td>≥ 2.27 to ≤ 250</td>
 <td>31.91</td>
+<td>33.01 to 184.1</td>
 <td>198.5</td>
 <td>180</td>
 <td>pvt</td>
@@ -377,6 +719,7 @@ scripts/characterize.py all                        # all cells
 <td>kHz</td>
 <td>≥ 4 to ≤ 393</td>
 <td>46.25</td>
+<td>46.71 to 239.4</td>
 <td>254.1</td>
 <td>180</td>
 <td>pvt</td>
@@ -388,6 +731,7 @@ scripts/characterize.py all                        # all cells
 <td>dB</td>
 <td>–</td>
 <td>0.05986</td>
+<td>0.07542 to 1.959</td>
 <td>2.073</td>
 <td>180</td>
 <td>pvt</td>
@@ -395,10 +739,11 @@ scripts/characterize.py all                        # all cells
 </tr>
 <tr>
 <td><code>noise</code></td>
-<td>Input-referred current noise</td>
+<td>Input-referred current noise, rms, 0.5-20 Hz</td>
 <td>pA</td>
 <td>≤ 30</td>
 <td>1.532</td>
+<td>1.715 to 56.82</td>
 <td>63.36</td>
 <td>180</td>
 <td>pvt</td>
@@ -410,6 +755,7 @@ scripts/characterize.py all                        # all cells
 <td>dB</td>
 <td>≥ 70</td>
 <td>108.4</td>
+<td>109.2 to 109.4</td>
 <td>110.4</td>
 <td>180</td>
 <td>pvt</td>
@@ -421,6 +767,7 @@ scripts/characterize.py all                        # all cells
 <td>dB</td>
 <td>≥ 100</td>
 <td>111.5</td>
+<td>112.2 to 112.4</td>
 <td>113.4</td>
 <td>180</td>
 <td>pvt</td>
@@ -432,6 +779,7 @@ scripts/characterize.py all                        # all cells
 <td>mV</td>
 <td>–</td>
 <td>-1.203e-09</td>
+<td>1.843e-11</td>
 <td>1.209e-09</td>
 <td>45</td>
 <td>pvt</td>
@@ -443,6 +791,7 @@ scripts/characterize.py all                        # all cells
 <td>uA</td>
 <td>–</td>
 <td>136.6</td>
+<td>148.7</td>
 <td>158.6</td>
 <td>45</td>
 <td>pvt</td>
@@ -454,6 +803,7 @@ scripts/characterize.py all                        # all cells
 <td>uW</td>
 <td>≤ 1500</td>
 <td>409.9</td>
+<td>490.6</td>
 <td>571</td>
 <td>45</td>
 <td>pvt</td>
@@ -465,6 +815,7 @@ scripts/characterize.py all                        # all cells
 <td>mV</td>
 <td>–</td>
 <td>-13.71</td>
+<td>-7.371</td>
 <td>3.04</td>
 <td>45</td>
 <td>pvt</td>
@@ -476,6 +827,7 @@ scripts/characterize.py all                        # all cells
 <td>V</td>
 <td>–</td>
 <td>1.322</td>
+<td>1.421</td>
 <td>1.524</td>
 <td>45</td>
 <td>pvt</td>
@@ -483,10 +835,11 @@ scripts/characterize.py all                        # all cells
 </tr>
 <tr>
 <td><code>swing</code></td>
-<td>Differential output swing</td>
+<td>Differential output swing, peak-to-peak</td>
 <td>V</td>
 <td>≥ 2.4</td>
 <td>1.081</td>
+<td>5.061 to 6.572</td>
 <td>7.18</td>
 <td>180</td>
 <td>pvt</td>
@@ -498,6 +851,7 @@ scripts/characterize.py all                        # all cells
 <td>%</td>
 <td>≤ 2</td>
 <td>0.001957</td>
+<td>0.02912 to 1.066</td>
 <td>2.705</td>
 <td>180</td>
 <td>pvt</td>
@@ -505,10 +859,11 @@ scripts/characterize.py all                        # all cells
 </tr>
 <tr>
 <td><code>thd</code></td>
-<td>Output amplitude</td>
+<td>Differential output amplitude, peak-to-peak</td>
 <td>V</td>
 <td>–</td>
 <td>2.804</td>
+<td>2.808 to 3.217</td>
 <td>3.356</td>
 <td>180</td>
 <td>pvt</td>
@@ -520,6 +875,7 @@ scripts/characterize.py all                        # all cells
 <td>mV</td>
 <td>≥ -50 to ≤ 50</td>
 <td>-13.8</td>
+<td>-7.396</td>
 <td>3.171</td>
 <td>45</td>
 <td>pvt</td>
@@ -531,6 +887,7 @@ scripts/characterize.py all                        # all cells
 <td>mV</td>
 <td>–</td>
 <td>0.4116</td>
+<td>1.052</td>
 <td>2.575</td>
 <td>45</td>
 <td>pvt</td>
@@ -542,6 +899,7 @@ scripts/characterize.py all                        # all cells
 <td>us</td>
 <td>–</td>
 <td>680.2</td>
+<td>1041</td>
 <td>1240</td>
 <td>45</td>
 <td>pvt</td>
@@ -553,6 +911,7 @@ scripts/characterize.py all                        # all cells
 <td>uA</td>
 <td>≥ 80 to ≤ 300</td>
 <td>136.6</td>
+<td>148.7</td>
 <td>158.6</td>
 <td>45</td>
 <td>pvt</td>
@@ -564,6 +923,7 @@ scripts/characterize.py all                        # all cells
 <td>ns</td>
 <td>–</td>
 <td>828.4</td>
+<td>898.4 to 4550</td>
 <td>4748</td>
 <td>180</td>
 <td>pvt</td>
@@ -575,6 +935,7 @@ scripts/characterize.py all                        # all cells
 <td>ns</td>
 <td>–</td>
 <td>1740</td>
+<td>1894 to 1.057e+04</td>
 <td>1.093e+04</td>
 <td>180</td>
 <td>pvt</td>
@@ -586,6 +947,7 @@ scripts/characterize.py all                        # all cells
 <td>%</td>
 <td>–</td>
 <td>0</td>
+<td>8.301e-10 to 0.2761</td>
 <td>1.033</td>
 <td>180</td>
 <td>pvt</td>
@@ -597,6 +959,7 @@ scripts/characterize.py all                        # all cells
 <td>ns</td>
 <td>–</td>
 <td>3635</td>
+<td>4103 to 2.255e+04</td>
 <td>2.329e+04</td>
 <td>180</td>
 <td>pvt</td>
@@ -608,6 +971,7 @@ scripts/characterize.py all                        # all cells
 <td>V/s</td>
 <td>–</td>
 <td>3.241e+05</td>
+<td>3.331e+05 to 1.429e+06</td>
 <td>1.446e+06</td>
 <td>180</td>
 <td>pvt</td>
@@ -619,6 +983,7 @@ scripts/characterize.py all                        # all cells
 <td>V/s</td>
 <td>–</td>
 <td>3.241e+05</td>
+<td>3.331e+05 to 1.429e+06</td>
 <td>1.446e+06</td>
 <td>180</td>
 <td>pvt</td>
@@ -630,6 +995,7 @@ scripts/characterize.py all                        # all cells
 <td>ns</td>
 <td>–</td>
 <td>1369</td>
+<td>1383 to 1.031e+04</td>
 <td>1.053e+04</td>
 <td>180</td>
 <td>pvt</td>
@@ -641,6 +1007,7 @@ scripts/characterize.py all                        # all cells
 <td>ns</td>
 <td>–</td>
 <td>1369</td>
+<td>1383 to 1.031e+04</td>
 <td>1.053e+04</td>
 <td>180</td>
 <td>pvt</td>
@@ -652,6 +1019,7 @@ scripts/characterize.py all                        # all cells
 <td>ppm</td>
 <td>–</td>
 <td>-425.6</td>
+<td>5.098 to 201.1</td>
 <td>303.1</td>
 <td>180</td>
 <td>pvt</td>
@@ -663,6 +1031,7 @@ scripts/characterize.py all                        # all cells
 <td>kΩ</td>
 <td>–</td>
 <td>27.6</td>
+<td>29.48 to 1003</td>
 <td>1008</td>
 <td>180</td>
 <td>pvt</td>
@@ -674,6 +1043,7 @@ scripts/characterize.py all                        # all cells
 <td>V</td>
 <td>–</td>
 <td>1.191</td>
+<td>1.319</td>
 <td>1.515</td>
 <td>45</td>
 <td>pvt</td>
@@ -685,6 +1055,7 @@ scripts/characterize.py all                        # all cells
 <td>V</td>
 <td>–</td>
 <td>1.569</td>
+<td>2.047</td>
 <td>2.517</td>
 <td>45</td>
 <td>pvt</td>
@@ -696,6 +1067,7 @@ scripts/characterize.py all                        # all cells
 <td>mV</td>
 <td>≥ 0</td>
 <td>68.55</td>
+<td>331.2</td>
 <td>482.8</td>
 <td>45</td>
 <td>pvt</td>
@@ -707,6 +1079,7 @@ scripts/characterize.py all                        # all cells
 <td>dB</td>
 <td>–</td>
 <td>75.81</td>
+<td>88.74</td>
 <td>132.5</td>
 <td>200</td>
 <td>mc</td>
@@ -718,6 +1091,7 @@ scripts/characterize.py all                        # all cells
 <td>dB</td>
 <td>–</td>
 <td>74.44</td>
+<td>86.91</td>
 <td>121.7</td>
 <td>200</td>
 <td>mc</td>
@@ -729,6 +1103,7 @@ scripts/characterize.py all                        # all cells
 <td>dB</td>
 <td>–</td>
 <td>32.89</td>
+<td>47.73</td>
 <td>72.59</td>
 <td>200</td>
 <td>mc</td>
@@ -740,6 +1115,7 @@ scripts/characterize.py all                        # all cells
 <td>dB</td>
 <td>–</td>
 <td>80.52</td>
+<td>93.98</td>
 <td>130.7</td>
 <td>200</td>
 <td>mc</td>
@@ -751,6 +1127,7 @@ scripts/characterize.py all                        # all cells
 <td>dB</td>
 <td>–</td>
 <td>79.18</td>
+<td>92.27</td>
 <td>117.6</td>
 <td>200</td>
 <td>mc</td>
@@ -762,6 +1139,7 @@ scripts/characterize.py all                        # all cells
 <td>dB</td>
 <td>–</td>
 <td>39.21</td>
+<td>54.37</td>
 <td>89.48</td>
 <td>200</td>
 <td>mc</td>
@@ -773,6 +1151,7 @@ scripts/characterize.py all                        # all cells
 <td>mV</td>
 <td>–</td>
 <td>-3.305</td>
+<td>0.05538</td>
 <td>3.829</td>
 <td>200</td>
 <td>mc</td>
@@ -828,7 +1207,7 @@ scripts/characterize.py all                        # all cells
 <td>corner ff, rfsel 0, temperature -40, vdd 3.6</td>
 </tr>
 <tr>
-<td>Input-referred current noise (maximum)</td>
+<td>Input-referred current noise, rms, 0.5-20 Hz (maximum)</td>
 <td>63.36</td>
 <td>pA</td>
 <td>corner ff, rfsel 0, temperature 85, vdd 3.6</td>
@@ -852,7 +1231,7 @@ scripts/characterize.py all                        # all cells
 <td>corner ff, temperature 85, vdd 3.6</td>
 </tr>
 <tr>
-<td>Differential output swing (minimum)</td>
+<td>Differential output swing, peak-to-peak (minimum)</td>
 <td>1.081</td>
 <td>V</td>
 <td>corner ss, rfsel 0, temperature -40, vdd 3.0</td>
@@ -966,7 +1345,7 @@ scripts/characterize.py all                        # all cells
 <td>0.8779 to 1.211</td>
 </tr>
 <tr>
-<td>Input-referred current noise</td>
+<td>Input-referred current noise, rms, 0.5-20 Hz</td>
 <td>pA</td>
 <td>44.69 to 63.36</td>
 <td>13.94 to 17.6</td>
@@ -990,7 +1369,7 @@ scripts/characterize.py all                        # all cells
 <td>111.5 to 113.1</td>
 </tr>
 <tr>
-<td>Differential output swing</td>
+<td>Differential output swing, peak-to-peak</td>
 <td>V</td>
 <td>1.081 to 7.12</td>
 <td>5.931 to 7.167</td>
@@ -1006,7 +1385,7 @@ scripts/characterize.py all                        # all cells
 <td>0.001957 to 0.08532</td>
 </tr>
 <tr>
-<td>Output amplitude</td>
+<td>Differential output amplitude, peak-to-peak</td>
 <td>V</td>
 <td>3.1 to 3.356</td>
 <td>2.873 to 2.94</td>

@@ -8,13 +8,28 @@
 
 `info` shows that the proposal has no limit for the value.
 
+## Typical values
+
+Condition: corner tt, 27 °C, VDD = 3.3 V, schematic. Use these values to compare the cell with other designs.
+
+`code`: 0..3 = 25k, 100k, 350k, 1M.
+
+| Test | Value | Unit | code=0 | code=1 | code=2 | code=3 |
+| --- | --- | --- | --- | --- | --- | --- |
+| `resistance` | Resistance | kΩ | 28.79 | 103.6 | 353.3 | 1003 |
+| `resistance` | Error from the nominal value | % | 15.17 | 3.574 | 0.939 | 0.26 |
+| `resistance` | Change over the output swing | % | 12.86 | 3.776 | 1.146 | 0.4214 |
+
 ## Results
 
-| Test | Value | Unit | Limit | Min | Max | Points | Profile | Status |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `resistance` | Resistance | kΩ | – | 27.67 | 1004 | 180 | pvt | info |
-| `resistance` | Error from the nominal value | % | – | 0.1452 | 20.82 | 180 | pvt | info |
-| `resistance` | Change over the output swing | % | – | 0.2147 | 28.51 | 180 | pvt | info |
+Typ is the value at the typical condition. If the test uses more than one code, Typ is the range of the codes.
+For a mismatch test (`mc`), Typ is the mean of the runs.
+
+| Test | Value | Unit | Limit | Min | Typ | Max | Points | Profile | Status |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `resistance` | Resistance | kΩ | – | 27.67 | 28.79 to 1003 | 1004 | 180 | pvt | info |
+| `resistance` | Error from the nominal value | % | – | 0.1452 | 0.26 to 15.17 | 20.82 | 180 | pvt | info |
+| `resistance` | Change over the output swing | % | – | 0.2147 | 0.4214 to 12.86 | 28.51 | 180 | pvt | info |
 
 ## Results for each code
 
