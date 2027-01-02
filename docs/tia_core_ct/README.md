@@ -6,6 +6,8 @@
 **Result: the CT-CMFB is feasible, but not as Fig. 2 shows it.** The common-mode loop of Fig. 2 is unstable. One resistor and one capacitor at the output of the 5T OTA correct this.
 With this change, the cell meets all limits that `tia_core` meets. It does not meet the same three limits that `tia_core` does not meet. Refer to [Comparison](#comparison-with-the-sc-cmfb).
 
+A version with one fifth of the power is in [`tia_core_ct_lp`](../tia_core_ct_lp/README.md).
+
 | Item | Status |
 | --- | --- |
 | Schematic | Complete |

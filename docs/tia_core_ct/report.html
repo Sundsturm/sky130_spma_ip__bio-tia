@@ -3,6 +3,7 @@
 <code>tia_core</code> has a switched-capacitor (SC) CMFB. <code>tia_core_ct</code> has the continuous-time (CT) CMFB of Fig. 2 in the proposal: an RC sense network and a five-transistor (5T) OTA.</p>
 <p><strong>Result: the CT-CMFB is feasible, but not as Fig. 2 shows it.</strong> The common-mode loop of Fig. 2 is unstable. One resistor and one capacitor at the output of the 5T OTA correct this.
 With this change, the cell meets all limits that <code>tia_core</code> meets. It does not meet the same three limits that <code>tia_core</code> does not meet. Refer to <a href="#comparison-with-the-sc-cmfb">Comparison</a>.</p>
+<p>A version with one fifth of the power is in <a href="../tia_core_ct_lp/README.md"><code>tia_core_ct_lp</code></a>.</p>
 <table>
 <thead>
 <tr>

@@ -1,0 +1,110 @@
+<?xml version="1.0" standalone="yes"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1"
+  width="100%" height="100%" viewBox="0 0 1024 768"
+  style="fill: none; font-family: Helvetica;
+ font: Helvetica;
+">
+
+<!-- Creator: NGspice -->
+
+<rect x="0" y="0" width="1024" height="768" fill="white" stroke="none"/>
+<text stroke="none" fill="black" font-size="16" x="358" y="752">
+ms
+</text>
+<text transform="rotate(-90, 20, 394)"  stroke="none" fill="black" font-size="16" x="20" y="394">
+uW
+</text>
+<text stroke="none" fill="black" font-size="16" x="10" y="16">
+tran1: "Light power on the photodiode"
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M85 704l0 -640"/>
+<text stroke="none" fill="black" font-size="16" x="65" y="728">
+1.50
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M182 704l0 -640"/>
+<text stroke="none" fill="black" font-size="16" x="162" y="728">
+1.60
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M279 704l0 -640"/>
+<text stroke="none" fill="black" font-size="16" x="259" y="728">
+1.70
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M376 704l0 -640"/>
+<text stroke="none" fill="black" font-size="16" x="356" y="728">
+1.80
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M473 704l0 -640"/>
+<text stroke="none" fill="black" font-size="16" x="453" y="728">
+1.90
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M570 704l0 -640"/>
+<text stroke="none" fill="black" font-size="16" x="550" y="728">
+2.00
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M667 704l0 -640"/>
+<text stroke="none" fill="black" font-size="16" x="647" y="728">
+2.10
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M764 704l0 -640"/>
+<text stroke="none" fill="black" font-size="16" x="744" y="728">
+2.20
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M861 704l0 -640"/>
+<text stroke="none" fill="black" font-size="16" x="841" y="728">
+2.30
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M958 704l0 -640"/>
+<text stroke="none" fill="black" font-size="16" x="938" y="728">
+2.40
+</text>
+<text stroke="none" fill="black" font-size="16" x="614" y="752">
+     
+</text>
+<path stroke="black" d="M85 704l873 0"/>
+<text stroke="none" fill="black" font-size="16" x="53" y="712">
+0.0
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M85 624l873 0"/>
+<text stroke="none" fill="black" font-size="16" x="53" y="632">
+2.0
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M85 544l873 0"/>
+<text stroke="none" fill="black" font-size="16" x="53" y="552">
+4.0
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M85 464l873 0"/>
+<text stroke="none" fill="black" font-size="16" x="53" y="472">
+6.0
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M85 384l873 0"/>
+<text stroke="none" fill="black" font-size="16" x="53" y="392">
+8.0
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M85 304l873 0"/>
+<text stroke="none" fill="black" font-size="16" x="43" y="312">
+10.0
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M85 224l873 0"/>
+<text stroke="none" fill="black" font-size="16" x="43" y="232">
+12.0
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M85 144l873 0"/>
+<text stroke="none" fill="black" font-size="16" x="43" y="152">
+14.0
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M85 64l873 0"/>
+<text stroke="none" fill="black" font-size="16" x="43" y="72">
+16.0
+</text>
+<text stroke="none" fill="black" font-size="16" x="10" y="32">
+V
+</text>
+<path stroke="red" d="M436 23l43 0"/>
+<text stroke="none" fill="black" font-size="16" x="489" y="32">
+light_uw
+</text>
+<path stroke="red" d="M85 504l97 0 0 -104 1 -95 0 -121 96 0M279 304l0 -120M279 304l1 100M280 504l0 -100M280 504l96 0 0 -104 1 -95 0 -121 96 0M473 304l0 -120M473 304l1 100M474 504l0 -100M474 504l96 0 0 -104 1 -95 0 -121 96 0M667 304l0 -120M667 304l1 100"/>
+<path stroke="red" d="M668 504l0 -100M668 504l96 0 0 -104 1 -95 0 -121 96 0M861 304l0 -120M861 304l1 100M862 504l0 -100M862 504l96 0"/>
+</svg>

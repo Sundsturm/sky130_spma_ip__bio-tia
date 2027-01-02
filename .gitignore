@@ -32,3 +32,5 @@ sim_build/
 /cace/.*.yaml
 /cace/templates/tia_core/2-bit_*.sym
 /cace/templates/tia_core_ct/2-bit_*.sym
+/cace/templates/tia_core_ct_lp/2-bit_*.sym
+/cace/templates/tia_core_ct_lp/chopper.sym
