@@ -1,0 +1,137 @@
+<?xml version="1.0" standalone="yes"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1"
+  width="100%" height="100%" viewBox="0 0 1024 768"
+  style="fill: none; font-family: Helvetica;
+ font: Helvetica;
+">
+
+<!-- Creator: NGspice -->
+
+<rect x="0" y="0" width="1024" height="768" fill="white" stroke="none"/>
+<text stroke="none" fill="black" font-size="16" x="358" y="752">
+ms
+</text>
+<text transform="rotate(-90, 20, 389)"  stroke="none" fill="black" font-size="16" x="20" y="389">
+V
+</text>
+<text stroke="none" fill="black" font-size="16" x="10" y="16">
+tran1: "Power-up, then the outputs during the light pulses"
+</text>
+<path stroke="black" d="M75 704l0 -637"/>
+<text stroke="none" fill="black" font-size="16" x="60" y="728">
+0.0
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M149 704l0 -637"/>
+<text stroke="none" fill="black" font-size="16" x="134" y="728">
+0.2
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M223 704l0 -637"/>
+<text stroke="none" fill="black" font-size="16" x="208" y="728">
+0.4
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M297 704l0 -637"/>
+<text stroke="none" fill="black" font-size="16" x="282" y="728">
+0.6
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M371 704l0 -637"/>
+<text stroke="none" fill="black" font-size="16" x="356" y="728">
+0.8
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M445 704l0 -637"/>
+<text stroke="none" fill="black" font-size="16" x="430" y="728">
+1.0
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M519 704l0 -637"/>
+<text stroke="none" fill="black" font-size="16" x="504" y="728">
+1.2
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M593 704l0 -637"/>
+<text stroke="none" fill="black" font-size="16" x="578" y="728">
+1.4
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M667 704l0 -637"/>
+<text stroke="none" fill="black" font-size="16" x="652" y="728">
+1.6
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M741 704l0 -637"/>
+<text stroke="none" fill="black" font-size="16" x="726" y="728">
+1.8
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M815 704l0 -637"/>
+<text stroke="none" fill="black" font-size="16" x="800" y="728">
+2.0
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M889 704l0 -637"/>
+<text stroke="none" fill="black" font-size="16" x="874" y="728">
+2.2
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M963 704l0 -637"/>
+<text stroke="none" fill="black" font-size="16" x="948" y="728">
+2.4
+</text>
+<text stroke="none" fill="black" font-size="16" x="614" y="752">
+     
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M75 704l888 0"/>
+<text stroke="none" fill="black" font-size="16" x="33" y="712">
+-0.5
+</text>
+<path stroke="black" d="M75 613l888 0"/>
+<text stroke="none" fill="black" font-size="16" x="43" y="621">
+0.0
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M75 522l888 0"/>
+<text stroke="none" fill="black" font-size="16" x="43" y="530">
+0.5
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M75 431l888 0"/>
+<text stroke="none" fill="black" font-size="16" x="43" y="439">
+1.0
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M75 340l888 0"/>
+<text stroke="none" fill="black" font-size="16" x="43" y="348">
+1.5
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M75 249l888 0"/>
+<text stroke="none" fill="black" font-size="16" x="43" y="257">
+2.0
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M75 158l888 0"/>
+<text stroke="none" fill="black" font-size="16" x="43" y="166">
+2.5
+</text>
+<path stroke="black" stroke-dasharray="1,2" d="M75 67l888 0"/>
+<text stroke="none" fill="black" font-size="16" x="43" y="75">
+3.0
+</text>
+<text stroke="none" fill="black" font-size="16" x="10" y="32">
+     
+</text>
+<path stroke="red" d="M444 23l44 0"/>
+<text stroke="none" fill="black" font-size="16" x="498" y="32">
+v(outp)
+</text>
+<path stroke="red" d="M75 613l7 0 1 -1 1 0 1 -1 0 -4 1 -2 0 -5 1 -3 0 -6 1 -5 0 -13 1 3M89 613l0 -37M89 613l5 0M94 614l0 -1M94 614l1 4M95 620l0 -56 1 -36 0 -137 1 -123 0 -15 1 -9 0 -12 1 -4 0 -12 1 -7 0 -5 1 -7 0 -12 1 -5 0 -12 1 -7 0 -5 1 -5"/>
+<path stroke="red" d="M104 293l0 -142M104 293l1 111M105 434l0 -49 1 -13 0 -13 1 -3 0 -6 1 -4 0 -2 1 -4 0 -6 1 -3 0 -6 1 -3 0 -3 1 -3 0 -3 555 0M667 327l0 -14M667 327l1 9M668 382l0 -46M668 382l1 10M669 398l0 -6M669 398l1 4M670 405l0 -3M670 405l2 2"/>
+<path stroke="red" d="M672 407l32 0 0 -12 1 -7 0 -45 1 -12 0 -11 1 -3 0 -2 1 -1 0 -1 33 0M741 326l0 -13M741 326l1 10M742 381l0 -45M742 381l1 10M743 397l0 -6M743 397l1 4M744 405l0 -4M744 405l2 2 32 0 0 -12 1 -6 0 -45 1 -11 0 -13 1 -3 0 -3 1 0"/>
+<path stroke="red" d="M782 314l0 -1 33 0M815 326l0 -13M815 326l1 10M816 382l0 -46M816 382l1 10M817 398l0 -6M817 398l1 4M818 405l0 -3M818 405l2 2 32 0 0 -12 1 -7 0 -45 1 -12 0 -11 1 -3 0 -2 1 -1 0 -1 33 0M889 326l0 -13M889 326l1 10M890 381l0 -45"/>
+<path stroke="red" d="M890 381l1 10M891 397l0 -6M891 397l1 4M892 405l0 -4M892 405l2 2 32 0 0 -12 1 -6 0 -45 1 -12 0 -12 1 -3 0 -3 1 0 0 -1 33 0"/>
+<path stroke="blue" d="M75 23l44 0"/>
+<text stroke="none" fill="black" font-size="16" x="129" y="32">
+v(outn)
+</text>
+<path stroke="blue" d="M75 613l7 0 1 -1 1 0 1 -1 0 -4 1 -2 0 -5 1 -3 0 -6 1 -5 0 -13 1 3M89 613l0 -37M89 613l5 0M94 614l0 -1M94 614l1 4M95 620l0 -56 1 -36 0 -137 1 -123 0 -15 1 -9 0 -12 1 -4 0 -12 1 -7 0 -5 1 -7 0 -12 1 -5 0 -12 1 -7 0 -5 1 -5"/>
+<path stroke="blue" d="M104 293l0 -142M104 293l1 111M105 434l0 -49 1 -13 0 -13 1 -3 0 -6 1 -4 0 -2 1 -4 0 -6 1 -3 0 -6 1 -3 0 -3 1 -3 0 -3 555 0 0 -14 1 -10 0 -46 1 -10 0 -6 1 -3 0 -4 1 0 0 -1 33 0M704 231l0 -12M704 231l1 7M705 283l0 -45M705 283l1 11"/>
+<path stroke="blue" d="M706 306l0 -12M706 306l1 3M707 310l0 -1M707 310l1 1M708 312l0 -1M708 312l1 0M709 313l0 -1M709 313l32 0 0 -14 1 -9 0 -45 1 -11 0 -6 1 -4 0 -3 1 -1 0 -1 33 0M778 230l0 -11M778 230l1 7M779 281l0 -44M779 281l1 12M780 305l0 -12"/>
+<path stroke="blue" d="M780 305l1 3M781 311l0 -3M781 311l1 1 1 0M783 313l0 -1M783 313l32 0 0 -14 1 -10 0 -46 1 -10 0 -6 1 -3 0 -4 1 0 0 -1 33 0M852 231l0 -12M852 231l1 7M853 283l0 -45M853 283l1 11M854 306l0 -12M854 306l1 3M855 310l0 -1M855 310l1 1"/>
+<path stroke="blue" d="M856 312l0 -1M856 312l1 0M857 313l0 -1M857 313l32 0 0 -14 1 -9 0 -45 1 -11 0 -6 1 -4 0 -3 1 -1 0 -1 33 0M926 230l0 -11M926 230l1 7M927 281l0 -44M927 281l1 12M928 305l0 -12M928 305l1 3M929 311l0 -3M929 311l1 1 1 0M931 313l0 -1"/>
+<path stroke="blue" d="M931 313l32 0"/>
+<path stroke="#FFA500" d="M444 39l44 0"/>
+<text stroke="none" fill="black" font-size="16" x="498" y="48">
+vocm
+</text>
+<path stroke="#FFA500" d="M75 613l7 0 1 -1 1 0 1 -1 0 -4 1 -2 0 -5 1 -3 0 -6 1 -5 0 -13 1 3M89 613l0 -37M89 613l5 0M94 614l0 -1M94 614l1 4M95 620l0 -56 1 -36 0 -137 1 -123 0 -15 1 -9 0 -12 1 -4 0 -12 1 -7 0 -5 1 -7 0 -12 1 -5 0 -12 1 -7 0 -5"/>
+<path stroke="#FFA500" d="M103 156l1 -5M104 293l0 -142M104 293l1 111M105 434l0 -49 1 -13 0 -13 1 -3 0 -6 1 -4 0 -2 1 -4 0 -6 1 -3 0 -6 1 -3 0 -3 1 -3 0 -3 851 0"/>
+</svg>

@@ -31,3 +31,4 @@ sim_build/
 /cace/_docs/
 /cace/.*.yaml
 /cace/templates/tia_core/2-bit_*.sym
+/cace/templates/tia_core_ct/2-bit_*.sym
