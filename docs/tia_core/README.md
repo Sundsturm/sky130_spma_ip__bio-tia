@@ -124,7 +124,7 @@ Four testbenches in `testbenches/xschem` have launchers and graphs. These testbe
 ## Differences from the proposal
 
 - The proposal gives 1.55 V to 1.75 V for VCM. The tests use VDD/2, thus 1.5 V to 1.8 V.
-- The proposal gives a continuous-time CMFB. The schematic has a switched-capacitor CMFB.
+- The proposal gives a continuous-time CMFB. The schematic has a switched-capacitor CMFB. For a comparison of the two, refer to [`tia_core_ct`](../tia_core_ct/README.md#comparison-with-the-sc-cmfb).
 - The proposal gives 2 MΩ as the maximum R_F. The maximum of the bank is 1 MΩ on each side.
 
 ## Limits of the results
