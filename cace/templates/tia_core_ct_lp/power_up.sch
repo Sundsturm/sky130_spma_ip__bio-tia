@@ -213,7 +213,7 @@ C {code_shown.sym} 1700 -900 0 0 {name=NGSPICE only_toplevel=false value=".contr
 set num_threads=CACE\{jobs\}
 option method=gear
 option reltol=1e-4
-tran 1u 2m uic
+tran 1u 2m 0 0.2u uic
 let n=length(time)-1
 let vocm=(v(outp)+v(outn))/2
 let IDD=-i(vdd)[n]

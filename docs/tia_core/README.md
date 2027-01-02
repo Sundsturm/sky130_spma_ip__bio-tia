@@ -11,6 +11,8 @@ The amplifier operates as a transimpedance amplifier (TIA) with two on-chip feed
 | Simulation with parasitics | TBA |
 | Chopper, IDAC, clock generator, top level | TBA |
 
+**NOTE:** The results are from before the switch of the 25 kΩ tap in `2-bit_rheostat` changed from 1 unit to 4 units. Refer to [Rheostat switch](../tia_core_ct_lp/README.md#rheostat-switch).
+
 ![Schematic of tia_core](img/schematic.png)
 
 ## Files

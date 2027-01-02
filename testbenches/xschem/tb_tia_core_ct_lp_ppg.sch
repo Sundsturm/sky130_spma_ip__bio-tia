@@ -174,7 +174,7 @@ C {vsource.sym} 360 -1280 0 0 {name=VCHOP value="\{vchop\}" savecurrent=false}
 C {vsource.sym} 95 -1280 0 0 {name=VCM value="\{vcm\}" savecurrent=false}
 C {lab_pin.sym} 210 -1330 1 0 {name=p7 sig_type=std_logic lab=VDD}
 C {lab_pin.sym} 210 -1230 3 0 {name=p8 sig_type=std_logic lab=VB4}
-C {isource.sym} 210 -1280 0 0 {name=IBIAS value="1u"}
+C {isource.sym} 210 -1280 0 0 {name=IBIAS value="0.5u"}
 C {lab_pin.sym} -80 -660 1 0 {name=p19 sig_type=std_logic lab=PH}
 C {lab_pin.sym} -80 -560 3 0 {name=p20 sig_type=std_logic lab=VSS}
 C {bsource.sym} -80 -610 0 0 {name=BPH VAR=V FUNC="'TIME-tb*floor(TIME/tb)'"}
@@ -268,7 +268,7 @@ option klu
 shell rm -f tb_tia_core_ct_lp_ppg.raw tb_tia_core_ct_lp_ppg.txt
 save outp outn vcm popt vis#branch vdd#branch
 op
-if (abs((v(outp)+v(outn))/2-v(vcm)) gt 0.2) or (abs(i(vdd)) lt 10u)
+if (abs((v(outp)+v(outn))/2-v(vcm)) gt 0.2) or (abs(i(vdd)) lt 4u)
   echo INVALID OPERATING POINT
   quit
 end

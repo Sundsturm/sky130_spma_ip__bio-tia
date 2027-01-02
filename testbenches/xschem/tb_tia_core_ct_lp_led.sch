@@ -172,7 +172,7 @@ C {vsource.sym} 360 -1280 0 0 {name=VCHOP value="pulse(0 \{vchop\} \{tdchop\} 1n
 C {vsource.sym} 95 -1280 0 0 {name=VCM value="pwl(0 0 100u \{vcm\})" savecurrent=false}
 C {lab_pin.sym} 210 -1330 1 0 {name=p7 sig_type=std_logic lab=VDD}
 C {lab_pin.sym} 210 -1230 3 0 {name=p8 sig_type=std_logic lab=VB4}
-C {isource.sym} 210 -1280 0 0 {name=IBIAS value="1u"}
+C {isource.sym} 210 -1280 0 0 {name=IBIAS value="0.5u"}
 C {lab_pin.sym} -60 -660 1 0 {name=p17 sig_type=std_logic lab=POPT}
 C {lab_pin.sym} -60 -560 3 0 {name=p18 sig_type=std_logic lab=VSS}
 C {vsource.sym} -60 -610 0 0 {name=VOPT value="pulse(\{pdc\} \{pdc+pac\} \{t0\} 1u 1u \{tw\} \{tp\})" savecurrent=false}

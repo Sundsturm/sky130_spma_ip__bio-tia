@@ -25,7 +25,7 @@ paths:
 pins:
   VDD: {description: "Analog supply, 3.3 V", type: power, direction: inout}
   VSS: {description: "Analog ground", type: ground, direction: inout}
-  VB4: {description: "Bias input, 1 uA into the pin (IBIAS_OTA)", type: signal, direction: input}
+  VB4: {description: "Bias input, 0.5 uA into the pin (IBIAS_OTA)", type: signal, direction: input}
   INN: {description: "Inverting input", type: signal, direction: input}
   INP: {description: "Non-inverting input", type: signal, direction: input}
   OUTP: {description: "Positive output", type: signal, direction: output}
@@ -35,7 +35,7 @@ pins:
 
 default_conditions:
   vdd: {description: "Analog supply; VCM is VDD/2", display: "VDD", unit: "V", typical: 3.3}
-  ib: {description: "Bias current", display: "IB", unit: "uA", typical: 1}
+  ib: {description: "Bias current", display: "IB", unit: "uA", typical: 0.5}
   cl: {description: "Load at each output", display: "CL", unit: "pF", typical: 30}
   cpd: {description: "Photodiode capacitance", display: "CPD", unit: "pF", typical: 45}
   rfsel: {description: "RF code: 0..3 = 25k, 100k, 350k, 1M", display: "RF_SEL", typical: 3}
@@ -334,7 +334,7 @@ parameters:
     description: "Power-up with the continuous-time CMFB and the 25 kHz chopper clock"
     spec:
       VOCM_ERR:
-        display: "Output common-mode error after 3 ms"
+        display: "Output common-mode error after 0.5 ms"
         unit: "mV"
         minimum: {value: -50}
         typical: {value: any}
@@ -354,7 +354,7 @@ parameters:
       IDD_CLK:
         display: "Supply current"
         unit: "uA"
-        minimum: {value: 10}
+        minimum: {value: 4}
         typical: {value: any}
         maximum: {value: 100}
     tool:
@@ -424,7 +424,7 @@ parameters:
       IDD_END:
         display: "Supply current after the recovery, start at 0 V"
         unit: "uA"
-        minimum: {value: 10}
+        minimum: {value: 4}
         typical: {value: any}
         maximum: {value: 100}
     tool:
@@ -458,7 +458,7 @@ parameters:
       IDD_END:
         display: "Supply current after the recovery, start at VDD"
         unit: "uA"
-        minimum: {value: 10}
+        minimum: {value: 4}
         typical: {value: any}
         maximum: {value: 100}
     tool:
@@ -759,7 +759,7 @@ parameters:
       IDD_CHOP:
         display: "Supply current"
         unit: "uA"
-        minimum: {value: 10}
+        minimum: {value: 4}
         typical: {value: any}
         maximum: {value: 100}
     tool:

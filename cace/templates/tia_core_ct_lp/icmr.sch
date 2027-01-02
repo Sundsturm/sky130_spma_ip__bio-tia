@@ -213,11 +213,11 @@ C {code_shown.sym} 1700 -1460 0 0 {name=MODELS only_toplevel=false value=".lib C
 "}
 C {code_shown.sym} 1700 -900 0 0 {name=NGSPICE only_toplevel=false value=".control
 set num_threads=CACE\{jobs\}
-option method=gear
+option method=trap
 option reltol=1e-4
 op
 * no result file if the core is not in its normal state
-if (abs((v(outp)+v(outn))/2-v(vcm)) gt 0.2) or (abs(i(vdd)) lt 10u) or (abs(i(vdd)) gt 100u)
+if (abs((v(outp)+v(outn))/2-v(vcm)) gt 0.2) or (abs(i(vdd)) lt 4u) or (abs(i(vdd)) gt 100u)
   echo INVALID OPERATING POINT
   quit
 end

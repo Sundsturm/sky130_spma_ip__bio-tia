@@ -214,14 +214,14 @@ C {code_shown.sym} 1700 -900 0 0 {name=NGSPICE only_toplevel=false value=".contr
 set num_threads=CACE\{jobs\}
 option method=gear
 option reltol=1e-4
-tran 1u 3m uic
+tran 1u 600u 0 0.2u uic
 let vocm=(v(outp)+v(outn))/2
 let vod=v(outp)-v(outn)
 let idd=-i(vdd)
-meas tran vavg avg vocm from=2.8m to=3m
-meas tran IDD avg idd from=2.8m to=3m
+meas tran vavg avg vocm from=480u to=600u
+meas tran IDD avg idd from=480u to=600u
 let VOCM_ERR=vavg-v(vcm)[length(time)-1]
-meas tran VOCM_PP pp vocm from=2.8m to=3m
+meas tran VOCM_PP pp vocm from=480u to=600u
 let er=abs(vocm-vavg)
 meas tran T_START when er=0.02 fall=last
 echo $&VOCM_ERR $&VOCM_PP $&T_START $&IDD > CACE\{simpath\}/CACE\{filename\}_CACE\{N\}.data

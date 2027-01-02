@@ -161,7 +161,7 @@ L=23.77
 model=res_xhigh_po_0p69
 spiceprefix=X
 mult=1}
-C {tg.sym} -470 -430 3 1 {name=x1 l=0.5 wp=3 wn=1 mp=1 mn=1}
+C {tg.sym} -470 -430 3 1 {name=x1 l=0.5 wp=3 wn=1 mp=4 mn=4}
 C {tg.sym} -380 -290 3 1 {name=x2 l=0.5 wp=3 wn=1 mp=1 mn=1}
 C {tg.sym} -200 -430 3 1 {name=x3 l=0.5 wp=3 wn=1 mp=1 mn=1}
 C {tg.sym} 300 -430 3 1 {name=x4 l=0.5 wp=3 wn=1 mp=1 mn=1}

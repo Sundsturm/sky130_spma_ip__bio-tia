@@ -217,7 +217,7 @@ C {code_shown.sym} 1700 -900 0 0 {name=NGSPICE only_toplevel=false value=".contr
 set num_threads=CACE\{jobs\}
 option method=gear
 option reltol=1e-4
-tran 1u 300u
+tran 1u 300u 0 0.2u
 let cm=(v(outp)+v(outn))/2-v(vcm)
 let idd=-i(vdd)
 meas tran CM_END avg cm from=250u to=300u

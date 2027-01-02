@@ -367,7 +367,7 @@ C {vsource.sym} 360 -1280 0 0 {name=VCHOP value="\{vchop\}" savecurrent=false}
 C {vsource.sym} 95 -1280 0 0 {name=VCM value="\{vcm\}" savecurrent=false}
 C {lab_pin.sym} 210 -1330 1 0 {name=p7 sig_type=std_logic lab=VDD}
 C {lab_pin.sym} 210 -1230 3 0 {name=p8 sig_type=std_logic lab=VB4}
-C {isource.sym} 210 -1280 0 0 {name=IBIAS value="1u"}
+C {isource.sym} 210 -1280 0 0 {name=IBIAS value="0.5u"}
 C {lab_pin.sym} -60 -660 1 0 {name=p19 sig_type=std_logic lab=INN}
 C {lab_pin.sym} -60 -560 3 0 {name=p20 sig_type=std_logic lab=FBN}
 C {vsource.sym} -60 -610 0 0 {name=VPN value="dc 0" savecurrent=false}
@@ -435,7 +435,7 @@ set cn = ( C5p C15p C25p C35p )
 set cv = ( 5p 15p 25p 35p )
 set cd = ( b00 b01 b10 b11 )
 op
-if (abs((v(outp)+v(outn))/2-v(vcm)) gt 0.2) or (abs(i(vdd)) lt 10u)
+if (abs((v(outp)+v(outn))/2-v(vcm)) gt 0.2) or (abs(i(vdd)) lt 4u)
   echo INVALID OPERATING POINT
   quit
 end

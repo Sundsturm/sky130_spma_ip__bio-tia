@@ -217,7 +217,7 @@ set num_threads=CACE\{jobs\}
 option sparse
 option method=gear
 option reltol=1e-4
-tran 1u 711u 0 0.5u
+tran 1u 711u 0 0.2u
 let vod=v(outp)-v(outn)
 let cm=(v(outp)+v(outn))/2-v(vcm)
 let idd=-i(vdd)

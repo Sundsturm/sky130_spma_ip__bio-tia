@@ -223,7 +223,7 @@ end
 option sparse
 op
 * no result file if the core is not in its normal state
-if (abs((v(outp)+v(outn))/2-v(vcm)) gt 0.2) or (abs(i(vdd)) lt 10u) or (abs(i(vdd)) gt 100u)
+if (abs((v(outp)+v(outn))/2-v(vcm)) gt 0.2) or (abs(i(vdd)) lt 4u) or (abs(i(vdd)) gt 100u)
   echo INVALID OPERATING POINT
   quit
 end
